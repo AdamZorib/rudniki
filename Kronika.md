@@ -26,7 +26,7 @@ Jedno było dla niego dobre. Po trzech latach mógł odejść. Nikt nie miał pr
 
 Kto założył kuźnicę i kiedy? Tego nie wiemy. Była starsza niż umowa, bo Wärner dostał ją z ziemią i łąkami, które „dawniej do niej należały”. [1](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
-Wyżej nad strugą był młyn z tartakiem, dzisiejsza Suszka. [11](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) [60](https://pl.wikipedia.org/wiki/Nadle%C5%9Bnictwo_Nied%C5%BAwiady) W 1664 roku urzędnicy króla zapisali, że „dla wyrwania tamy pusto stoi”. O kuźnicy za Przechlewem nie znaleźliśmy w tym spisie ani słowa. Jest w nim folwark Hamer, ale to inne miejsce, koło [Koczały](https://adamzorib.github.io/koczala/). [59](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) [2](https://polona.pl/preview/2a4d8dfa-6443-4eb0-b336-eebccde3c317)
+Wyżej nad strugą był młyn z tartakiem, dzisiejsza Suszka. [11](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) [61](https://pl.wikipedia.org/wiki/Nadle%C5%9Bnictwo_Nied%C5%BAwiady) W 1664 roku urzędnicy króla zapisali, że „dla wyrwania tamy pusto stoi”. O kuźnicy za Przechlewem nie znaleźliśmy w tym spisie ani słowa. Jest w nim folwark Hamer, ale to inne miejsce, koło [Koczały](https://adamzorib.github.io/koczala/). [60](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) [2](https://polona.pl/preview/2a4d8dfa-6443-4eb0-b336-eebccde3c317)
 
 ### Sześć nazwisk
 
@@ -52,7 +52,7 @@ Historyk Konstanty Kościński opisał Zielony Most w 1909 roku. Była tu [bar
 
 Cały opis wsi z książki Konstantego Kościńskiego o Przechlewie i okolicy. [3](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
 
-W 1920 roku polski spis nazw podał obok Zielonego Mostu jeszcze jedną: Żelazny Młot. [29](https://polona.pl/preview/a5f7cba7-79d0-4701-ba77-5fe2f1fdfdbc) Dzisiejszą nazwę ogłoszono urzędowo w 1947 roku. [41](https://polona.pl/preview/c6677c81-d420-493b-9dfc-976a86b5c07e) [42](https://polona.pl/preview/f8380144-263e-4c73-aae8-f0f68e28eb9f)
+W 1920 roku polski spis nazw podał obok Zielonego Mostu jeszcze jedną: Żelazny Młot. [30](https://polona.pl/preview/a5f7cba7-79d0-4701-ba77-5fe2f1fdfdbc) Dzisiejszą nazwę ogłoszono urzędowo w 1947 roku. [42](https://polona.pl/preview/c6677c81-d420-493b-9dfc-976a86b5c07e) [43](https://polona.pl/preview/f8380144-263e-4c73-aae8-f0f68e28eb9f)
 
 ## 1800–1918 · Siedem kilometrów
 
@@ -82,6 +82,8 @@ Część dzieci przychodziła z [Pakotulska](https://adamzorib.github.io/pakotul
 
 Gazeta z Grudziądza zapowiada nową szkołę w Pakotulsku, po niemiecku Pagdanzig. [21](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_053_245466/page/n1/mode/1up)
 
+14 marca 1876 roku urodził się tu Joseph Ziegenhagen. Skończył gimnazjum w Chojnicach, potem seminarium w Pelplinie. W 1901 roku został księdzem, a trzy lata później uczył religii w gimnazjum w Lubawie. [26](https://archive.org/details/kpbc.umk.pl.1293_lubawa_einunddreizigster_jahresbericht_1905_001_234557)
+
 ### Godzina
 
 W październiku 1876 roku wybierano elektorów, czyli ludzi, którzy mieli potem wybrać posłów. Głosowano w [Szczytnie](https://adamzorib.github.io/szczytno/#wybory). Z Eisenhammer też było to siedem kilometrów. W skardze napisano, że ludzie przyszli licznie i na czas. [6](https://www.digitale-sammlungen.de/de/view/bsb11365840?page=970)
@@ -102,7 +104,7 @@ Notatka z gazety z Grudziądza o owcy rzeźnika z Eisenhammer. [24](https://
 
 ### Te same nazwiska
 
-Na niemieckich listach strat z pierwszej wojny jest co najmniej 38 żołnierzy z Eisenhammer. Przy siedmiu stoi, że żołnierz nie żyje. To Albert Patzlaff, Theodor Schnase, Josef Hoffmann, Franz Michalke, Albert von Wedelstädt, Robert Warnke i Johann Schulz. [28](https://doi.org/10.5281/zenodo.18330751)
+Na niemieckich listach strat z pierwszej wojny jest co najmniej 38 żołnierzy z Eisenhammer. Przy siedmiu stoi, że żołnierz nie żyje. To Albert Patzlaff, Theodor Schnase, Josef Hoffmann, Franz Michalke, Albert von Wedelstädt, Robert Warnke i Johann Schulz. [29](https://doi.org/10.5281/zenodo.18330751)
 
 W 1748 roku mieszkali tu Sznaz i Michałki. [2](https://polona.pl/preview/2a4d8dfa-6443-4eb0-b336-eebccde3c317) Na listach strat są Schnase i Michalke. Brzmi to prawie tak samo. Czy to te same rodziny, nikt nie sprawdził, ale to możliwe.
 
@@ -112,37 +114,37 @@ Po pierwszej wojnie wieś została w Niemczech. O tych latach wiemy głównie 
 
 ### Jedno nazwisko
 
-W kalendarzach powiatowych na lata 1927, 1928, 1931 i 1932 jest spis gmin. Przy Eisenhammer zawsze stoi ten sam przewodniczący: Komischke. Imienia nie podano. [32](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1927/140/) [33](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1928/165/) [34](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1931/171/) [36](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1932/142/) W 1748 roku mieszkał tu Ertman Kamyszkie. [2](https://polona.pl/preview/2a4d8dfa-6443-4eb0-b336-eebccde3c317) To pewnie to samo nazwisko, tylko zapisane po polsku. Czy ta sama rodzina, nie wiemy.
+W kalendarzach powiatowych na lata 1927, 1928, 1931 i 1932 jest spis gmin. Przy Eisenhammer zawsze stoi ten sam przewodniczący: Komischke. Imienia nie podano. [33](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1927/140/) [34](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1928/165/) [35](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1931/171/) [37](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1932/142/) W 1748 roku mieszkał tu Ertman Kamyszkie. [2](https://polona.pl/preview/2a4d8dfa-6443-4eb0-b336-eebccde3c317) To pewnie to samo nazwisko, tylko zapisane po polsku. Czy ta sama rodzina, nie wiemy.
 
 ![Pozycja 18](assets/soltys-1931.webp)
 
-Kalendarz powiatowy: Eisenhammer, 343 mieszkańców, przewodniczący gminy Komischke. Nagłówek i wiersze zestawiono z jednej strony. [34](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1931/171/)
+Kalendarz powiatowy: Eisenhammer, 343 mieszkańców, przewodniczący gminy Komischke. Nagłówek i wiersze zestawiono z jednej strony. [35](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1931/171/)
 
 ### Jedynka w tabeli
 
-W maju 1927 roku do szkoły chodziło 62 dzieci. Uczyło ich dwóch nauczycieli w dwóch klasach. Szkoła była katolicka, ale chodzili do niej też ewangelicy, razem dziewiętnaścioro. W rubryce „jüd.” stoi jedynka. To jeden żydowski chłopiec. [31](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112)
+W maju 1927 roku do szkoły chodziło 62 dzieci. Uczyło ich dwóch nauczycieli w dwóch klasach. Szkoła była katolicka, ale chodzili do niej też ewangelicy, razem dziewiętnaścioro. W rubryce „jüd.” stoi jedynka. To jeden żydowski chłopiec. [32](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112)
 
 ![Pozycja 93](assets/szkola-1927.webp)
 
-Spis szkół: dwie klasy, 29 chłopców i 33 dziewczęta. Jedynka w szesnastej kolumnie to żydowski chłopiec. Zestawione z jednej strony. [31](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112)
+Spis szkół: dwie klasy, 29 chłopców i 33 dziewczęta. Jedynka w szesnastej kolumnie to żydowski chłopiec. Zestawione z jednej strony. [32](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112)
 
-Dwa lata wcześniej spis policzył we wsi i w leśnych osadach sześcioro Żydów. [38](http://web.archive.org/web/20161021202538/http://gemeinde.eisenhammer.kreis-schlochau.de/) Kilkoro mieszkało tu już dawniej. Cztery spisy z lat 1871–1905 podają od trzech do sześciu osób. [17](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) [18](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) [25](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) [26](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) W 1925 roku była to pewnie jedna rodzina, a chłopiec był jej synem. Jak się nazywali i co się z nimi stało, nie wiemy.
+Dwa lata wcześniej spis policzył we wsi i w leśnych osadach sześcioro Żydów. [39](http://web.archive.org/web/20161021202538/http://gemeinde.eisenhammer.kreis-schlochau.de/) Kilkoro mieszkało tu już dawniej. Cztery spisy z lat 1871–1905 podają od trzech do sześciu osób. [17](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) [18](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) [25](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) [27](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) W 1925 roku była to pewnie jedna rodzina, a chłopiec był jej synem. Jak się nazywali i co się z nimi stało, nie wiemy.
 
-W 1931 roku szkołą kierował Leo Kroschel. [35](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1931/167/)
+W 1931 roku szkołą kierował Leo Kroschel. [36](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1931/167/)
 
 ### Wieś na mapie
 
-Mapa z lat trzydziestych pokazuje domy przy drodze i nad strugą. Struga nazywa się Hammer-Fließ, czyli potok od kuźnicy. [30](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg) Samej kuźnicy dawno już nie było. Na wschód ciągną się łąki pocięte rowami. Dalej jest osada Voßberg, czyli Lisia Góra. Po wojnie nazwano ją Leśną Górą. [30](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg) [44](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb)
+Mapa z lat trzydziestych pokazuje domy przy drodze i nad strugą. Struga nazywa się Hammer-Fließ, czyli potok od kuźnicy. [31](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg) Samej kuźnicy dawno już nie było. Na wschód ciągną się łąki pocięte rowami. Dalej jest osada Voßberg, czyli Lisia Góra. Po wojnie nazwano ją Leśną Górą. [31](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg) [45](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb)
 
 ![Domy, struga i dwa cmentarze](assets/mapa.webp)
 
-Krzyżyki oznaczają cmentarze: jeden u góry przy drodze, drugi z lewej na skraju lasu. „F.” to leśniczówka. [30](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg)
+Krzyżyki oznaczają cmentarze: jeden u góry przy drodze, drugi z lewej na skraju lasu. „F.” to leśniczówka. [31](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg)
 
-Na mapie są dwa cmentarze. [30](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg) Większy jest katolicki. Mniejszy, na skraju lasu, był ewangelicki. [39](https://poewangelicku.pl/przewodnik/dziedzictwo/rudniki-cmentarz.html) W 1993 roku nie było na nim ani jednego nagrobka. Rosły 33 lipy. Zostały słupy bramy i betonowa płyta z 1922 roku. Jest na niej nazwa wsi i liczba 786. [39](https://poewangelicku.pl/przewodnik/dziedzictwo/rudniki-cmentarz.html) Co znaczy ta liczba, nie wiadomo.
+Na mapie są dwa cmentarze. [31](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg) Większy jest katolicki. Mniejszy, na skraju lasu, był ewangelicki. [40](https://poewangelicku.pl/przewodnik/dziedzictwo/rudniki-cmentarz.html) W 1993 roku nie było na nim ani jednego nagrobka. Rosły 33 lipy. Zostały słupy bramy i betonowa płyta z 1922 roku. Jest na niej nazwa wsi i liczba 786. [40](https://poewangelicku.pl/przewodnik/dziedzictwo/rudniki-cmentarz.html) Co znaczy ta liczba, nie wiadomo.
 
 ### 28 lutego 1945
 
-Wieś zajęła radziecka 19. armia. Było to 28 lutego 1945 roku, dzień po zajęciu Pakotulska. [40](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Kto wtedy jeszcze tu był i co się działo z mieszkańcami, nie wiemy. Żadnej relacji nie znaleźliśmy.
+Wieś zajęła radziecka 19. armia. Było to 28 lutego 1945 roku, dzień po zajęciu Pakotulska. [41](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Kto wtedy jeszcze tu był i co się działo z mieszkańcami, nie wiemy. Żadnej relacji nie znaleźliśmy.
 
 ## 1945–1974 · Klucze u sołtysa
 
@@ -150,41 +152,41 @@ Nowa nazwa przyszła z błędem. Nowy nauczyciel zastał klucze, ale nie zasta�
 
 ### Numer 118a
 
-28 kwietnia 1947 roku urząd wojewódzki w Szczecinie ogłosił nowe nazwy. Przy Rudnikach wydrukowano niemiecką nazwę Elsenau. Przy [Olszanowie](https://adamzorib.github.io/olszanowo/) wydrukowano Eisenhammer. Było na odwrót. [41](https://polona.pl/preview/c6677c81-d420-493b-9dfc-976a86b5c07e)
+28 kwietnia 1947 roku urząd wojewódzki w Szczecinie ogłosił nowe nazwy. Przy Rudnikach wydrukowano niemiecką nazwę Elsenau. Przy [Olszanowie](https://adamzorib.github.io/olszanowo/) wydrukowano Eisenhammer. Było na odwrót. [42](https://polona.pl/preview/c6677c81-d420-493b-9dfc-976a86b5c07e)
 
 ![Pomyłka](assets/zamiana-1947.webp)
 
-Wiersze 19 i 20. Niemieckie nazwy Rudnik i Olszanowa są zamienione. Zestawione z jednej strony. [41](https://polona.pl/preview/c6677c81-d420-493b-9dfc-976a86b5c07e)
+Wiersze 19 i 20. Niemieckie nazwy Rudnik i Olszanowa są zamienione. Zestawione z jednej strony. [42](https://polona.pl/preview/c6677c81-d420-493b-9dfc-976a86b5c07e)
 
-Miesiąc później ukazał się następny spis. Ułożono go według nazw niemieckich. Rudniki dopisano między Eisenbrück a Elsenau, czyli między Żołną a Olszanowem. Dostały numer 118a. Nazwa niemiecka była już właściwa, ale zgubiono w niej jedną literę. [42](https://polona.pl/preview/f8380144-263e-4c73-aae8-f0f68e28eb9f) Czy ktoś naprawdę mówił przez ten miesiąc na wieś Olszanowo, nie wiemy. Pewnie był to tylko błąd w druku. Pierwszy spis też szedł według nazw niemieckich. Na stronie jest 67 wsi i tylko te dwie stoją w złej kolejności: Elsenau przed Eisenhammer. [41](https://polona.pl/preview/c6677c81-d420-493b-9dfc-976a86b5c07e)
+Miesiąc później ukazał się następny spis. Ułożono go według nazw niemieckich. Rudniki dopisano między Eisenbrück a Elsenau, czyli między Żołną a Olszanowem. Dostały numer 118a. Nazwa niemiecka była już właściwa, ale zgubiono w niej jedną literę. [43](https://polona.pl/preview/f8380144-263e-4c73-aae8-f0f68e28eb9f) Czy ktoś naprawdę mówił przez ten miesiąc na wieś Olszanowo, nie wiemy. Pewnie był to tylko błąd w druku. Pierwszy spis też szedł według nazw niemieckich. Na stronie jest 67 wsi i tylko te dwie stoją w złej kolejności: Elsenau przed Eisenhammer. [42](https://polona.pl/preview/c6677c81-d420-493b-9dfc-976a86b5c07e)
 
 ![118a](assets/poprawka-1947.webp)
 
-Rudniki wciśnięte między dwa numery. „Eisenhamer” ma tu tylko jedno „m”. Zestawione z jednej strony. [42](https://polona.pl/preview/f8380144-263e-4c73-aae8-f0f68e28eb9f)
+Rudniki wciśnięte między dwa numery. „Eisenhamer” ma tu tylko jedno „m”. Zestawione z jednej strony. [43](https://polona.pl/preview/f8380144-263e-4c73-aae8-f0f68e28eb9f)
 
 Rudniki pasują do żelaznego młota, bo w nazwie jest ruda. Czy ktoś o tym wtedy myślał, nie wiemy. Nie ma też dowodu, że kopano tu rudę.
 
 ### Trzydzieści trzy i sześć
 
-14 września 1947 roku mieszkały tu 33 rodziny polskie i sześć ukraińskich. [43](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) Ukraińców przesiedlono w tamtym roku w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). Skąd dokładnie przyjechali, nie wiemy. O Polakach też nie wiemy skąd.
+14 września 1947 roku mieszkały tu 33 rodziny polskie i sześć ukraińskich. [44](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) Ukraińców przesiedlono w tamtym roku w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). Skąd dokładnie przyjechali, nie wiemy. O Polakach też nie wiemy skąd.
 
-W 1948 roku do gromady Rudniki należały trzy leśniczówki: Przełomy, Mostek i Pstrągi. Było też nadleśnictwo Rudawa i osiedle Leśna Góra. [44](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb)
+W 1948 roku do gromady Rudniki należały trzy leśniczówki: Przełomy, Mostek i Pstrągi. Było też nadleśnictwo Rudawa i osiedle Leśna Góra. [45](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb)
 
 ### W siną dal
 
-Zenon Bogucki urodził się w 1940 roku w Równem, dziś w Ukrainie. W marcu 1945 roku przyjechał z rodzicami do [Czarnego](https://adamzorib.github.io/czarne/miasto/). Rodzice nie chodzili na zebrania, które urządzali Rosjanie. Za to wsadzono ich do pociągu na wschód. Sześć tygodni czekali w obozie w Olsztynie. Uratowało ich wstawiennictwo jakiegoś radzieckiego oficera. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82498)
+Zenon Bogucki urodził się w 1940 roku w Równem, dziś w Ukrainie. W marcu 1945 roku przyjechał z rodzicami do [Czarnego](https://adamzorib.github.io/czarne/miasto/). Rodzice nie chodzili na zebrania, które urządzali Rosjanie. Za to wsadzono ich do pociągu na wschód. Sześć tygodni czekali w obozie w Olsztynie. Uratowało ich wstawiennictwo jakiegoś radzieckiego oficera. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82498)
 
-W 1958 roku Bogucki zaczął uczyć w [Krzemieniewie](https://adamzorib.github.io/krzemieniewo/). Potem trafił do Rudnik. Objął kierownictwo szkoły po poprzedniku. Tamten „oddał klucze od szkoły sołtysowi i poszedł w siną dal”. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82498) Dlaczego odszedł, gazeta nie napisała.
+W 1958 roku Bogucki zaczął uczyć w [Krzemieniewie](https://adamzorib.github.io/krzemieniewo/). Potem trafił do Rudnik. Objął kierownictwo szkoły po poprzedniku. Tamten „oddał klucze od szkoły sołtysowi i poszedł w siną dal”. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82498) Dlaczego odszedł, gazeta nie napisała.
 
 ### Ziemniaki
 
-Po wojsku Bogucki uczył w Szczytnie, a potem znowu w Rudnikach. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82498) Około 1965 roku do tutejszej szkoły skierowano nową nauczycielkę, Alinę. Zgłosiła się do kierownika. Bogucki pracował akurat w polu, w ziemniakach. „Tak zaczęła się ich wielka miłość”, napisała po czterdziestu latach gazeta. Byli wtedy małżeństwem. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81769)
+Po wojsku Bogucki uczył w Szczytnie, a potem znowu w Rudnikach. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82498) Około 1965 roku do tutejszej szkoły skierowano nową nauczycielkę, Alinę. Zgłosiła się do kierownika. Bogucki pracował akurat w polu, w ziemniakach. „Tak zaczęła się ich wielka miłość”, napisała po czterdziestu latach gazeta. Byli wtedy małżeństwem. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81769)
 
 ### Motocykl na nartach
 
-Później Bogucki kierował szkołą w Nowej Brdzie. Zimą trudno było tam dojechać. Miał motocykl WSK, czyli wueskę. „Kiedyś wpadłem na pomysł, aby wyposażyć motocykl w narty”, opowiadał. Na skrzyżowaniu tuż przed Rudnikami o mało nie rozjechał go autobus. Narty zdjął. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82498)
+Później Bogucki kierował szkołą w Nowej Brdzie. Zimą trudno było tam dojechać. Miał motocykl WSK, czyli wueskę. „Kiedyś wpadłem na pomysł, aby wyposażyć motocykl w narty”, opowiadał. Na skrzyżowaniu tuż przed Rudnikami o mało nie rozjechał go autobus. Narty zdjął. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82498)
 
-W 1974 roku został dyrektorem szkoły w [Przechlewie](https://adamzorib.github.io/przechlewo/). Zrobiło się w niej ciasno, bo zamknięto szkoły w pięciu wsiach. Jedną z nich były Rudniki. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82498)
+W 1974 roku został dyrektorem szkoły w [Przechlewie](https://adamzorib.github.io/przechlewo/). Zrobiło się w niej ciasno, bo zamknięto szkoły w pięciu wsiach. Jedną z nich były Rudniki. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82498)
 
 ## Od 1974 · Sklep bez adresu
 
@@ -192,31 +194,31 @@ Najpierw wieś straciła szkołę. Potem sklep. Sklep jednak wrócił, tylko na 
 
 ### Nie mogą się pozbierać
 
-Na początku 1985 roku partia miała w Przechlewie gminną konferencję. Referat chwalił partyjne zebrania, ale nie wszyscy się z nim zgodzili. Andrzej Barański miał kłopot z jedną wsią: „Mamy jednak i Rudniki, gdzie nie mogą się pozbierać członkowie partii, i my nie możemy się z nimi pozbierać”. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3320)
+Na początku 1985 roku partia miała w Przechlewie gminną konferencję. Referat chwalił partyjne zebrania, ale nie wszyscy się z nim zgodzili. Andrzej Barański miał kłopot z jedną wsią: „Mamy jednak i Rudniki, gdzie nie mogą się pozbierać członkowie partii, i my nie możemy się z nimi pozbierać”. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3320)
 
 ### Ani hektara dobrej ziemi
 
-W 1970 roku policzono pola. Było ich 108 hektarów. Dobrej ziemi nie było wcale. Większość miała klasę piątą, resztę zapisano jako czwartą gorszą i szóstą. [46](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100) W 1985 roku wieś stanęła w konkursie gospodarności. Przydzielono ją do grupy wsi „rozrzuconych, o słabych glebach”. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3373)
+W 1970 roku policzono pola. Było ich 108 hektarów. Dobrej ziemi nie było wcale. Większość miała klasę piątą, resztę zapisano jako czwartą gorszą i szóstą. [47](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100) W 1985 roku wieś stanęła w konkursie gospodarności. Przydzielono ją do grupy wsi „rozrzuconych, o słabych glebach”. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3373)
 
 ### Siedem zwykłych, dwa kwadratowe
 
-Był piątek, zima 2006 roku. Koło przystanku stało kilka osób. Czekały na autobus, ale nie po to, żeby nim jechać. W środku był sklep. Na półkach leżały chleb, margaryna, papierosy, gazety, a nawet zabawki. Z przodu jechała łopata do śniegu. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81569)
+Był piątek, zima 2006 roku. Koło przystanku stało kilka osób. Czekały na autobus, ale nie po to, żeby nim jechać. W środku był sklep. Na półkach leżały chleb, margaryna, papierosy, gazety, a nawet zabawki. Z przodu jechała łopata do śniegu. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81569)
 
-Prowadził go Antoni Frieda razem z synem. Zaczynał ze wspólnikiem od małego mercedesa. Potem mieli robura, ale zimą się nie sprawdzał. Wtedy kupili autobus. „Był tu kiedyś sklep GS, ale kilkanaście lat temu go zlikwidowano”, powiedział jeden z panów pod wiatą. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81569)
+Prowadził go Antoni Frieda razem z synem. Zaczynał ze wspólnikiem od małego mercedesa. Potem mieli robura, ale zimą się nie sprawdzał. Wtedy kupili autobus. „Był tu kiedyś sklep GS, ale kilkanaście lat temu go zlikwidowano”, powiedział jeden z panów pod wiatą. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81569)
 
-Następny raz autobus miał przyjechać dopiero we wtorek. „Rodzina duża, do tego psy, kury, trzeba kupić dużo”, tłumaczyła jedna z klientek. Ktoś wziął siedem chlebów zwykłych i dwa kwadratowe. Po ponad pół godzinie autobus pojechał dalej, do Suszki. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81569)
+Następny raz autobus miał przyjechać dopiero we wtorek. „Rodzina duża, do tego psy, kury, trzeba kupić dużo”, tłumaczyła jedna z klientek. Ktoś wziął siedem chlebów zwykłych i dwa kwadratowe. Po ponad pół godzinie autobus pojechał dalej, do Suszki. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81569)
 
-„Kokosów na tym biznesie się nie zarabia”, mówił Frieda. Nie chciał jednak przestać. Brakowałoby mu tych wyjazdów i rozmów. „Niektórzy z moich klientów mają tak ciekawe historie, że można by książkę napisać”. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81569)
+„Kokosów na tym biznesie się nie zarabia”, mówił Frieda. Nie chciał jednak przestać. Brakowałoby mu tych wyjazdów i rozmów. „Niektórzy z moich klientów mają tak ciekawe historie, że można by książkę napisać”. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81569)
 
 ### Czternaście punktów
 
-We wrześniu 2003 roku wsie z gminy ścigały się w turnieju. Wygrały razem [Pawłówko](https://adamzorib.github.io/pawlowko/) i Dąbrowa. Miały po 109 punktów. Rudniki zdobyły czternaście i były ostatnie. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74584) Dwa lata później drużyny nie wystawiły. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81958) Trudno się dziwić. W całej wsi mieszkało wtedy około 65 osób. [54](https://www.polskawliczbach.pl/wies_Rudniki_przechlewo_pomorskie)
+We wrześniu 2003 roku wsie z gminy ścigały się w turnieju. Wygrały razem [Pawłówko](https://adamzorib.github.io/pawlowko/) i Dąbrowa. Miały po 109 punktów. Rudniki zdobyły czternaście i były ostatnie. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74584) Dwa lata później drużyny nie wystawiły. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81958) Trudno się dziwić. W całej wsi mieszkało wtedy około 65 osób. [55](https://www.polskawliczbach.pl/wies_Rudniki_przechlewo_pomorskie)
 
 ### Pszczoły
 
-Pasją Zenona Boguckiego na emeryturze były pszczoły. W 2008 roku miał koło Rudnik sporą pasiekę. „Pszczoły są lekarstwem na całe zło”, śmiał się. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82498)
+Pasją Zenona Boguckiego na emeryturze były pszczoły. W 2008 roku miał koło Rudnik sporą pasiekę. „Pszczoły są lekarstwem na całe zło”, śmiał się. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82498)
 
-Strona gminy wymienia Rudniki na szlaku kajakowym Górnej Brdy i na trasie rowerowej „Ornitologicznej”. [55](https://przechlewo.pl/strona/kajakowe) [56](https://przechlewo.pl/strona/rowerowe) W 2021 roku mieszkało tu 76 osób. [54](https://www.polskawliczbach.pl/wies_Rudniki_przechlewo_pomorskie)
+Strona gminy wymienia Rudniki na szlaku kajakowym Górnej Brdy i na trasie rowerowej „Ornitologicznej”. [56](https://przechlewo.pl/strona/kajakowe) [57](https://przechlewo.pl/strona/rowerowe) W 2021 roku mieszkało tu 76 osób. [55](https://www.polskawliczbach.pl/wies_Rudniki_przechlewo_pomorskie)
 
 ### Czego nie wiemy
 
@@ -224,7 +226,7 @@ Nie wiemy, kto założył kuźnicę, gdzie dokładnie stała i kiedy zgasła. N
 
 Nie znamy losów żydowskiej rodziny z 1925 roku. Nie znamy żadnej relacji z 1945 roku ani wspomnień pierwszych polskich i ukraińskich osadników. Nie wiemy, jak nazywał się nauczyciel, który oddał klucze, i kiedy dokładnie zamknięto szkołę.
 
-Są dwa opisy wsi, których nie czytaliśmy, bo nie ma ich w sieci. Jeden wydano po niemiecku w 1974 roku, drugi po polsku w 1975 roku. [57](https://www.digitale-sammlungen.de/de/view/bsb00096715?page=336) Warto poszukać ich w bibliotece.
+Są dwa opisy wsi, których nie czytaliśmy, bo nie ma ich w sieci. Jeden wydano po niemiecku w 1974 roku, drugi po polsku w 1975 roku. [58](https://www.digitale-sammlungen.de/de/view/bsb00096715?page=336) Warto poszukać ich w bibliotece.
 
 ## Kalendarium
 
@@ -260,29 +262,29 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1909** — Kościński opisuje Zielony Most. [3](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
 
-**1926** — Na czele gminy stoi Komischke. Kalendarz na rok 1927. [32](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1927/140/)
+**1926** — Na czele gminy stoi Komischke. Kalendarz na rok 1927. [33](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1927/140/)
 
-**1 V 1927** — W szkole jest 62 dzieci. [31](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112)
+**1 V 1927** — W szkole jest 62 dzieci. [32](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112)
 
-**28 II 1945** — Wieś zajmuje 19. armia. [40](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
+**28 II 1945** — Wieś zajmuje 19. armia. [41](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
-**28 IV 1947** — Urząd myli Rudniki z Olszanowem. [41](https://polona.pl/preview/c6677c81-d420-493b-9dfc-976a86b5c07e)
+**28 IV 1947** — Urząd myli Rudniki z Olszanowem. [42](https://polona.pl/preview/c6677c81-d420-493b-9dfc-976a86b5c07e)
 
-**27 V 1947** — Rudniki pod numerem 118a. [42](https://polona.pl/preview/f8380144-263e-4c73-aae8-f0f68e28eb9f)
+**27 V 1947** — Rudniki pod numerem 118a. [43](https://polona.pl/preview/f8380144-263e-4c73-aae8-f0f68e28eb9f)
 
-**14 IX 1947** — 33 rodziny polskie i sześć ukraińskich. [43](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
+**14 IX 1947** — 33 rodziny polskie i sześć ukraińskich. [44](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
-**XI 1954** — Dziennik urzędowy: gromada Rudniki wchodzi do gromady Przechlewo. [45](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754)
+**XI 1954** — Dziennik urzędowy: gromada Rudniki wchodzi do gromady Przechlewo. [46](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754)
 
-**1974** — Zenon Bogucki zostaje dyrektorem w Przechlewie. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82498)
+**1974** — Zenon Bogucki zostaje dyrektorem w Przechlewie. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82498)
 
-**II 1985** — Gazeta pisze, że partia w Rudnikach nie może się pozbierać. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3320)
+**II 1985** — Gazeta pisze, że partia w Rudnikach nie może się pozbierać. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3320)
 
-**IX 2003** — Ostatnie miejsce w turnieju wsi. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74584)
+**IX 2003** — Ostatnie miejsce w turnieju wsi. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74584)
 
-**10 II 2006** — Gazeta opisuje sklep w autobusie. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81569)
+**10 II 2006** — Gazeta opisuje sklep w autobusie. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81569)
 
-**14 III 2008** — Bogucki opowiada o kluczach, nartach i pszczołach. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82498)
+**14 III 2008** — Bogucki opowiada o kluczach, nartach i pszczołach. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82498)
 
 ## Liczby, nazwy, osoby
 
@@ -292,18 +294,18 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 | Rok | Osoby | Co policzono |
 |---|---|---|
-| 1818 | 105 | 12 dymów, liczba z opracowania. [39](https://poewangelicku.pl/przewodnik/dziedzictwo/rudniki-cmentarz.html) |
+| 1818 | 105 | 12 dymów, liczba z opracowania. [40](https://poewangelicku.pl/przewodnik/dziedzictwo/rudniki-cmentarz.html) |
 | 1867 | 313 | Spis pruski. [17](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
 | 1871 | 325 | 253 katolików, 69 ewangelików i 3 Żydów. [17](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
 | 1885 | 323 | 242 katolików, 75 ewangelików i 6 Żydów. 36 domów. [18](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) |
 | 1895 | 312 | 206 katolików, 100 ewangelików i 6 Żydów. [25](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) |
-| 1905 | 329 | 237 katolików, 88 ewangelików i 4 Żydów. [26](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) |
-| 1910 | 283 | Prawie wszyscy, 282 osoby, podali język niemiecki. [27](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) |
-| 1925 | 251 | Gmina w dawnych granicach. Razem z leśnymi osadami było 351 osób. [37](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) [38](http://web.archive.org/web/20161021202538/http://gemeinde.eisenhammer.kreis-schlochau.de/) |
-| 1933 | 304 | Już z leśnymi osadami. [37](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
-| 1939 | 288 | Ostatni spis niemiecki. [37](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
-| 2002 | 65 | Osiemnaście gospodarstw domowych. [54](https://www.polskawliczbach.pl/wies_Rudniki_przechlewo_pomorskie) |
-| 2021 | 76 | Spis powszechny. [54](https://www.polskawliczbach.pl/wies_Rudniki_przechlewo_pomorskie) |
+| 1905 | 329 | 237 katolików, 88 ewangelików i 4 Żydów. [27](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) |
+| 1910 | 283 | Prawie wszyscy, 282 osoby, podali język niemiecki. [28](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) |
+| 1925 | 251 | Gmina w dawnych granicach. Razem z leśnymi osadami było 351 osób. [38](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) [39](http://web.archive.org/web/20161021202538/http://gemeinde.eisenhammer.kreis-schlochau.de/) |
+| 1933 | 304 | Już z leśnymi osadami. [38](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1939 | 288 | Ostatni spis niemiecki. [38](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 2002 | 65 | Osiemnaście gospodarstw domowych. [55](https://www.polskawliczbach.pl/wies_Rudniki_przechlewo_pomorskie) |
+| 2021 | 76 | Spis powszechny. [55](https://www.polskawliczbach.pl/wies_Rudniki_przechlewo_pomorskie) |
 
 ### Imiona i nazwiska
 
@@ -345,9 +347,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 Szukaj zestawu *Eisenhammer, Kreis Schlochau*. Samo *Eisenhammer* nie wystarczy, bo tak nazywano kuźnice w całych Niemczech. W polskich książkach szukaj też nazwy Zielony Most. [4](https://archive.org/details/slownik-14)
 
-W 1910 roku obie parafie, katolicka i ewangelicka, oraz urząd stanu cywilnego były w Przechlewie, po niemiecku *Prechlau*. [27](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) Przed 1892 rokiem ewangelicy należeli do kościoła w Pakotulsku, po niemiecku *Pagdanzig*. [8](https://www.digitale-sammlungen.de/de/view/bsb11575906?page=298) [22](https://www.digitale-sammlungen.de/de/view/bsb11575918?page=38)
+W 1910 roku obie parafie, katolicka i ewangelicka, oraz urząd stanu cywilnego były w Przechlewie, po niemiecku *Prechlau*. [28](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) Przed 1892 rokiem ewangelicy należeli do kościoła w Pakotulsku, po niemiecku *Pagdanzig*. [8](https://www.digitale-sammlungen.de/de/view/bsb11575906?page=298) [22](https://www.digitale-sammlungen.de/de/view/bsb11575918?page=38)
 
-Wspólne dla wszystkich miejscowości pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [61](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich miejscowości pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [62](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -359,7 +361,7 @@ Dotknij punktu na mapie, aby poznać jego związek z Rudnikami. Możesz przeł�
 
 ### Rudniki (Eisenhammer)
 
-W 1910 roku 283 mieszkańców i 35 domów. [27](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up)
+W 1910 roku 283 mieszkańców i 35 domów. [28](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up)
 
 ### Leśna Góra (Voßberg)
 
@@ -367,11 +369,11 @@ Osada przyłączona do wsi w 1874 roku. W 1895 roku miała trzy domy i 33 o
 
 ### Suszka (Pflastermühl)
 
-Młyn i tartak nad tą samą strugą. W 1664 roku młyn stał pusty, bo wyrwało mu tamę. Po wojnie było tu nadleśnictwo Rudawa. [59](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) [11](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) [44](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb)
+Młyn i tartak nad tą samą strugą. W 1664 roku młyn stał pusty, bo wyrwało mu tamę. Po wojnie było tu nadleśnictwo Rudawa. [60](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) [11](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) [45](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb)
 
 ### Mostek (Fortbrück)
 
-Leśniczówka. W 1840 roku sprzedawano drewno z tego lasu, a kupcy zbierali się w Eisenhammer. [14](https://www.digitale-sammlungen.de/de/view/bsb10014912?page=305) [44](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb)
+Leśniczówka. W 1840 roku sprzedawano drewno z tego lasu, a kupcy zbierali się w Eisenhammer. [14](https://www.digitale-sammlungen.de/de/view/bsb10014912?page=305) [45](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb)
 
 ### Pakotulsko (Pagdanzig)
 
@@ -383,7 +385,7 @@ W 1876 roku szli tu wyborcy. Siedem kilometrów i godzina czekania. [6](https
 
 ### Przechlewo (Prechlau)
 
-Parafia i urząd. Tutaj od 1974 roku dyrektorem szkoły był Zenon Bogucki. [27](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82498)
+Parafia i urząd. Tutaj od 1974 roku dyrektorem szkoły był Zenon Bogucki. [28](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82498)
 
 ### Bielsko (Bölzig)
 
@@ -391,11 +393,11 @@ W 1748 roku sąsiedni folwark w tym samym spisie. [2](https://polona.pl/previ
 
 ### Nowa Brda (Neubraa)
 
-Do szkoły w tej wsi Bogucki jeździł zimą motocyklem z nartami. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82498)
+Do szkoły w tej wsi Bogucki jeździł zimą motocyklem z nartami. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82498)
 
 ### Rozlewisko Brdy ()
 
-Stąd jest zdjęcie na górze strony. [58](https://commons.wikimedia.org/wiki/File:Rozlewisko_Brdy_-_panoramio.jpg)
+Stąd jest zdjęcie na górze strony. [59](https://commons.wikimedia.org/wiki/File:Rozlewisko_Brdy_-_panoramio.jpg)
 
 **Kroniki okolicy** [Pakotulsko](https://adamzorib.github.io/pakotulsko/) · [Bielsko](https://adamzorib.github.io/bielsko/) · [Przechlewo](https://adamzorib.github.io/przechlewo/) · [Szczytno](https://adamzorib.github.io/szczytno/) · [Rzeczenica](https://adamzorib.github.io/rzeczenica/) · [Dąbrowa Człuchowska](https://adamzorib.github.io/dabrowa/) · [Nowa Wieś](https://adamzorib.github.io/nowa-wies/) · [Koczała](https://adamzorib.github.io/koczala/) · [Sąpolno](https://adamzorib.github.io/sapolno/) · [Gwieździn](https://adamzorib.github.io/gwiezdzin/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
@@ -405,37 +407,37 @@ Idziemy od leśniczówki przez wieś i strugę do drogi na Leśną Górę. Czę
 
 ### Leśniczówka (F.)
 
-Litera „F.” to skrót od „Försterei”. Najpóźniej od 1886 roku leśniczy mieszkał w tej wsi. [30](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg) [19](https://archive.org/details/pbc.gda.pl.Nr_023_75750)
+Litera „F.” to skrót od „Försterei”. Najpóźniej od 1886 roku leśniczy mieszkał w tej wsi. [31](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg) [19](https://archive.org/details/pbc.gda.pl.Nr_023_75750)
 
 ### Większy cmentarz ()
 
-Leży przy drodze naprzeciw leśniczówki. Katolicki. [30](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg) [39](https://poewangelicku.pl/przewodnik/dziedzictwo/rudniki-cmentarz.html)
+Leży przy drodze naprzeciw leśniczówki. Katolicki. [31](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg) [40](https://poewangelicku.pl/przewodnik/dziedzictwo/rudniki-cmentarz.html)
 
 ### Wieś przy drodze (Eisenhammer)
 
-Domy stoją jeden obok drugiego po obu stronach drogi. [30](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg)
+Domy stoją jeden obok drugiego po obu stronach drogi. [31](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg)
 
 ### Struga (Hammer-Fließ)
 
-Pewnie to ona obracała koła kuźnicy. Gdzie dokładnie stała kuźnica, nie wiemy. [30](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg)
+Pewnie to ona obracała koła kuźnicy. Gdzie dokładnie stała kuźnica, nie wiemy. [31](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg)
 
 ### Mały cmentarz ()
 
-Ewangelicki. Zostały słupy bramy i betonowa płyta z 1922 roku. [30](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg) [39](https://poewangelicku.pl/przewodnik/dziedzictwo/rudniki-cmentarz.html)
+Ewangelicki. Zostały słupy bramy i betonowa płyta z 1922 roku. [31](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg) [40](https://poewangelicku.pl/przewodnik/dziedzictwo/rudniki-cmentarz.html)
 
 ### Droga na Leśną Górę (nach Voßberg)
 
-Obok drogi są łąki pocięte rowami. Dalej było kilka domów Voßbergu. [30](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg)
+Obok drogi są łąki pocięte rowami. Dalej było kilka domów Voßbergu. [31](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg)
 
 ## Eisenhammer, Kreis Schlochau
 
 Rudniki, deutsch Eisenhammer, ist aus einem Hammerwerk entstanden. Am 17. April 1659 wurde der „Eisenhamer, so achter Prechlow lieget“, für drei Jahre an den „arbeitsamen Gesellen“ Greger Wärner verpachtet. Er zahlte 15 Taler im Jahr. In der Urkunde stehen seine Werkzeuge, darunter zwei Räder, eines für die Bälge und eines für den Hammer. Bezahlt wurde nach dem Pfund Kupfer. [1](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) 1748 ist von einem Hammer keine Rede mehr. Genannt werden Martyn Sznaz, Ertman Kamyszkie, Matysowa Flatogowa, Andreas Michałki, Hanc Kopkie und Hanc Michałk. [2](https://polona.pl/preview/2a4d8dfa-6443-4eb0-b336-eebccde3c317)
 
-August Bleske war seit 1853 Lehrer. 1887 unterrichtete er allein 131 Kinder. [16](https://www.digitale-sammlungen.de/de/view/bsb10014925?page=134) [20](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n124/mode/1up) Gemeindevorsteher war nach den Kreiskalendern von 1927 bis 1932 Komischke, Lehrer war 1931 Leo Kroschel. [32](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1927/140/) [36](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1932/142/) [35](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1931/167/) Am 28. Februar 1945 wurde das Dorf von der Roten Armee besetzt. [40](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
+August Bleske war seit 1853 Lehrer. 1887 unterrichtete er allein 131 Kinder. [16](https://www.digitale-sammlungen.de/de/view/bsb10014925?page=134) [20](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n124/mode/1up) Gemeindevorsteher war nach den Kreiskalendern von 1927 bis 1932 Komischke, Lehrer war 1931 Leo Kroschel. [33](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1927/140/) [37](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1932/142/) [36](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1931/167/) Am 28. Februar 1945 wurde das Dorf von der Roten Armee besetzt. [41](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
-Einwohner: 325 im Jahr 1871, 283 im Jahr 1910, 304 im Jahr 1933 und 288 im Jahr 1939. [17](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) [27](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) [37](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) 2021 waren es 76. [54](https://www.polskawliczbach.pl/wies_Rudniki_przechlewo_pomorskie)
+Einwohner: 325 im Jahr 1871, 283 im Jahr 1910, 304 im Jahr 1933 und 288 im Jahr 1939. [17](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) [28](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) [38](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) 2021 waren es 76. [55](https://www.polskawliczbach.pl/wies_Rudniki_przechlewo_pomorskie)
 
-Zur Familienforschung (1910): evangelische und katholische Pfarrei sowie Standesamt in Prechlau. [27](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) Ein Aufsatz von Manfred Vollack über Eisenhammer steht im Buch „Der Kreis Schlochau“, Kiel 1974, Seite 419–422. [57](https://www.digitale-sammlungen.de/de/view/bsb00096715?page=336)
+Zur Familienforschung (1910): evangelische und katholische Pfarrei sowie Standesamt in Prechlau. [28](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) Ein Aufsatz von Manfred Vollack über Eisenhammer steht im Buch „Der Kreis Schlochau“, Kiel 1974, Seite 419–422. [58](https://www.digitale-sammlungen.de/de/view/bsb00096715?page=336)
 
 ## Źródła i opracowania
 
@@ -516,112 +518,115 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 25. [Gemeindelexikon für die Provinz Westpreußen, spis z 2 XII 1895, Berlin 1898](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) · DE  
    272,7 ha, 36 domów, 59 gospodarstw, 312 osób, 100 ewangelików, 206 katolików, 6 Żydów; Voßberg 3 domy, 33 osoby. — Odczyt ze skanu · XII 2026
 
-26. [Gemeindelexikon für die Provinz Westpreußen, spis z 1 XII 1905, Berlin 1908](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) · DE  
+26. [Sprawozdanie progimnazjum w Lubawie (Löbau), 1905](https://archive.org/details/kpbc.umk.pl.1293_lubawa_einunddreizigster_jahresbericht_1905_001_234557) · DE  
+   Ks. Joseph Ziegenhagen, ur. 14 III 1876 w Eisenhammer, Kreis Schlochau: Konitz, Pelplin, święcenia 17 III 1901, nauczyciel religii. — Tekst rozpoznany maszynowo · XII 2026
+
+27. [Gemeindelexikon für die Provinz Westpreußen, spis z 1 XII 1905, Berlin 1908](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) · DE  
    36 zamieszkanych domów, 329 osób, 88 ewangelików, 237 katolików, 4 Żydów. — Odczyt ze skanu · XII 2026
 
-27. [Gemeindelexikon na podstawie spisu z 1 XII 1910, Prusy Zachodnie](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) · DE  
+28. [Gemeindelexikon na podstawie spisu z 1 XII 1910, Prusy Zachodnie](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) · DE  
    S. 52: 35 domów, 283 osoby, z tego 282 z językiem niemieckim. — Odczyt ze skanu · XII 2026
 
-28. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
+29. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
    Indeks pruskich list strat: wpisy z Eisenhammer, Kreis Schlochau. Indeks, nie skan; druku list nie oglądano. — Sprawdzono ze źródłem · XII 2026
 
-29. [Skorowidz polsko-niemiecki i niemiecko-polski miejscowości województwa pomorskiego, 1920](https://polona.pl/preview/a5f7cba7-79d0-4701-ba77-5fe2f1fdfdbc) · PL  
+30. [Skorowidz polsko-niemiecki i niemiecko-polski miejscowości województwa pomorskiego, 1920](https://polona.pl/preview/a5f7cba7-79d0-4701-ba77-5fe2f1fdfdbc) · PL  
    S. 91 i 108 (obrazy 97 i 114): Eisenhammer, powiat człuchowski = „Zielony Most (Żelazny młot)”. — Odczyt ze skanu · XII 2026
 
-30. [Topographische Karte 1:25 000, arkusz 2169 Prechlau, pomiar 1921, uzupełnienia 1935](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg) · MAPA  
+31. [Topographische Karte 1:25 000, arkusz 2169 Prechlau, pomiar 1921, uzupełnienia 1935](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg) · MAPA  
    Eisenhammer przy lewej krawędzi arkusza, Hammer-Fließ, zagrody „Voßberg zu Eisenhammer” — Odczyt ze skanu · XII 2026
 
-31. [Spis szkół powszechnych w Prusach, stan z 1 maja 1927, rejencja Schneidemühl](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112) · DE  
+32. [Spis szkół powszechnych w Prusach, stan z 1 maja 1927, rejencja Schneidemühl](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112) · DE  
    S. 71 (obraz n78), nr 93 Eisenhammer: szkoła katolicka, 2 klasy, 62 dzieci, 2 nauczycieli — Odczyt ze skanu · XII 2026
 
-32. [Heimat- und Kreiskalender Schlochau 1927, wykaz gmin](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1927/140/) · DE  
+33. [Heimat- und Kreiskalender Schlochau 1927, wykaz gmin](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1927/140/) · DE  
    Obraz 140, nr 16: Eisenhammer, 257 osób, przewodniczący gminy Komischke — Odczyt ze skanu · XII 2026
 
-33. [Heimat- und Kreiskalender Schlochau 1928, wykaz gmin](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1928/165/) · DE  
+34. [Heimat- und Kreiskalender Schlochau 1928, wykaz gmin](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1928/165/) · DE  
    Obraz 165, nr 16: Eisenhammer, 249 osób, Komischke — Odczyt ze skanu · XII 2026
 
-34. [Heimat- und Kreiskalender Schlochau 1931, wykaz gmin](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1931/171/) · DE  
+35. [Heimat- und Kreiskalender Schlochau 1931, wykaz gmin](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1931/171/) · DE  
    Obraz 171, nr 18: Eisenhammer, 343 osoby, Komischke — Odczyt ze skanu · XII 2026
 
-35. [Heimat- und Kreiskalender Schlochau 1931, wykaz szkół](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1931/167/) · DE  
+36. [Heimat- und Kreiskalender Schlochau 1931, wykaz szkół](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1931/167/) · DE  
    Obraz 167, nr 15: szkołą kieruje nauczyciel Leo Kroschel — Odczyt ze skanu · XII 2026
 
-36. [Heimat- und Kreiskalender Schlochau 1932, wykaz gmin](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1932/142/) · DE  
+37. [Heimat- und Kreiskalender Schlochau 1932, wykaz gmin](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1932/142/) · DE  
    Obraz 142, nr 19: Eisenhammer, 343 osoby, Komischke — Odczyt ze skanu · XII 2026
 
-37. [M. Rademacher, Deutsche Verwaltungsgeschichte: Landkreis Schlochau](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
+38. [M. Rademacher, Deutsche Verwaltungsgeschichte: Landkreis Schlochau](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
    Eisenhammer: 251 mieszkańców w 1925, 304 w 1933, 288 w 1939 — Opracowanie wtórne · odczyt XII 2026
 
-38. [G. Stübs, Die Gemeinde Eisenhammer im ehemaligen Kreis Schlochau (za Gemeindelexikon, Berlin 1930, s. 18; kopia z 21 X 2016)](http://web.archive.org/web/20161021202538/http://gemeinde.eisenhammer.kreis-schlochau.de/) · DE  
+39. [G. Stübs, Die Gemeinde Eisenhammer im ehemaligen Kreis Schlochau (za Gemeindelexikon, Berlin 1930, s. 18; kopia z 21 X 2016)](http://web.archive.org/web/20161021202538/http://gemeinde.eisenhammer.kreis-schlochau.de/) · DE  
    Spis z 16 VI 1925 w granicach z 1930: 351 osób, 48 domów, 75 gospodarstw, siedem miejsc zamieszkania — Opracowanie wtórne · odczyt XII 2026
 
-39. [Atlas dziedzictwa poewangelickiego, hasło „Rudniki – cmentarz ewangelicki”](https://poewangelicku.pl/przewodnik/dziedzictwo/rudniki-cmentarz.html) · PL  
+40. [Atlas dziedzictwa poewangelickiego, hasło „Rudniki – cmentarz ewangelicki”](https://poewangelicku.pl/przewodnik/dziedzictwo/rudniki-cmentarz.html) · PL  
    Karta cmentarza z 30 IX 1993 (H. Grecki): słupy bramne, płyta z 1922 r., aleje lipowe; dane spisu z 1925 — Opracowanie wtórne · odczyt XII 2026
 
-40. [Głos Słupski, nr 55, 24 lutego 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) · PL  
+41. [Głos Słupski, nr 55, 24 lutego 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) · PL  
    Kalendarium walk 1945: Rudniki zajęte 28 lutego przez 19. armię — Tekst rozpoznany maszynowo · XII 2026
 
-41. [Szczeciński Dziennik Wojewódzki, nr 7, 28 kwietnia 1947](https://polona.pl/preview/c6677c81-d420-493b-9dfc-976a86b5c07e) · PL  
+42. [Szczeciński Dziennik Wojewódzki, nr 7, 28 kwietnia 1947](https://polona.pl/preview/c6677c81-d420-493b-9dfc-976a86b5c07e) · PL  
    S. 251 (obraz 13), poz. 19–20: Rudniki – Elsenau, Olszanowo – Eisenhammer, czyli na odwrót — Odczyt ze skanu · XII 2026
 
-42. [Szczeciński Dziennik Wojewódzki, nr 8, 27 maja 1947](https://polona.pl/preview/f8380144-263e-4c73-aae8-f0f68e28eb9f) · PL  
+43. [Szczeciński Dziennik Wojewódzki, nr 8, 27 maja 1947](https://polona.pl/preview/f8380144-263e-4c73-aae8-f0f68e28eb9f) · PL  
    S. 259 (obraz 3), poz. 118a: Rudniki, -ik, rudnicki, powiat człuchowski, dawniej Eisenhammer — Odczyt ze skanu · XII 2026
 
-43. [R. Drozd o osadnictwie ludności ukraińskiej, „Słupskie Studia Historyczne”, nr 5, 1997](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) · PL  
+44. [R. Drozd o osadnictwie ludności ukraińskiej, „Słupskie Studia Historyczne”, nr 5, 1997](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) · PL  
    Tabela, obraz 242: Rudniki 14 września 1947, 33 rodziny polskie i 6 ukraińskich — Odczyt ze skanu · XII 2026
 
-44. [Szczeciński Dziennik Wojewódzki, nr 13, 5 sierpnia 1948, poz. 103](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb) · PL  
+45. [Szczeciński Dziennik Wojewódzki, nr 13, 5 sierpnia 1948, poz. 103](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb) · PL  
    S. 183 (obraz 19): gromada Rudniki: wieś, trzy leśniczówki, nadleśnictwo Rudawa, osiedle Leśna Góra — Odczyt ze skanu · XII 2026
 
-45. [Dziennik Urzędowy WRN w Koszalinie, nr 17, 27 listopada 1954](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754) · PL  
+46. [Dziennik Urzędowy WRN w Koszalinie, nr 17, 27 listopada 1954](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754) · PL  
    S. 97 (obraz 3): gromada Rudniki wchodzi do nowej gromady Przechlewo — Odczyt ze skanu · XII 2026
 
-46. [Rocznik Statystyczny Powiatu Człuchów, 1971](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100) · PL  
+47. [Rocznik Statystyczny Powiatu Człuchów, 1971](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100) · PL  
    S. 150 (obraz 152): 108 ha gruntów ornych w 1970 roku, z tego 86 ha w gospodarstwach indywidualnych — Odczyt ze skanu · XII 2026
 
-47. [Głos Pomorza, nr 43, 20 lutego 1985](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3320) · PL  
+48. [Głos Pomorza, nr 43, 20 lutego 1985](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3320) · PL  
    Głos o Rudnikach na konferencji partyjnej — Tekst rozpoznany maszynowo · XII 2026
 
-48. [Głos Pomorza, nr 97, 26 kwietnia 1985](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3373) · PL  
+49. [Głos Pomorza, nr 97, 26 kwietnia 1985](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3373) · PL  
    Konkurs „Sołectwo – Mistrz Gospodarności”: Rudniki w grupie wsi o słabych glebach — Tekst rozpoznany maszynowo · XII 2026
 
-49. [Dziennik Bałtycki, dodatek człuchowski, 26 września 2003](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74584) · PL  
+50. [Dziennik Bałtycki, dodatek człuchowski, 26 września 2003](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74584) · PL  
    Turniej wsi: Rudniki na ostatnim miejscu, 14 punktów — Tekst rozpoznany maszynowo · XII 2026
 
-50. [Dziennik Człuchowski, nr 6 (330), 11 lutego 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81769) · PL  
+51. [Dziennik Człuchowski, nr 6 (330), 11 lutego 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81769) · PL  
    S. 5: jak Alina i Zenon Boguccy poznali się w Rudnikach — Tekst rozpoznany maszynowo · XII 2026
 
-51. [Dziennik Człuchowski, 23 września 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81958) · PL  
+52. [Dziennik Człuchowski, 23 września 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81958) · PL  
    Turniej bez drużyn z Płaszczycy i Rudnik — Tekst rozpoznany maszynowo · XII 2026
 
-52. [P. Furtak, W sklepie bez adresu, „Dziennik Bałtycki”, dodatek człuchowski, nr 6, 10 lutego 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81569) · PL  
+53. [P. Furtak, W sklepie bez adresu, „Dziennik Bałtycki”, dodatek człuchowski, nr 6, 10 lutego 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81569) · PL  
    Reportaż z autobusu-sklepu; postój w Rudnikach przy przystanku PKS — Tekst rozpoznany maszynowo · XII 2026
 
-53. [Wueską z nartami krzewił oświatę, „Dziennik Człuchowski”, 14 marca 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82498) · PL  
+54. [Wueską z nartami krzewił oświatę, „Dziennik Człuchowski”, 14 marca 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82498) · PL  
    S. 12: Zenon Bogucki o szkole w Rudnikach, motocyklu z nartami i pszczołach — Odczyt ze skanu · XII 2026
 
-54. [Polska w liczbach: Rudniki, gmina Przechlewo (dane GUS)](https://www.polskawliczbach.pl/wies_Rudniki_przechlewo_pomorskie) · PL  
+55. [Polska w liczbach: Rudniki, gmina Przechlewo (dane GUS)](https://www.polskawliczbach.pl/wies_Rudniki_przechlewo_pomorskie) · PL  
    65 mieszkańców w 2002, 76 w 2021; mieszkania i wyposażenie w 2002 — Sprawdzono ze źródłem · XII 2026
 
-55. [Gmina Przechlewo, szlaki kajakowe](https://przechlewo.pl/strona/kajakowe) · PL  
+56. [Gmina Przechlewo, szlaki kajakowe](https://przechlewo.pl/strona/kajakowe) · PL  
    Szlak Górnej Brdy, 50 km, przez Nową Brdę, Rudniki i Garbaty Most — Sprawdzono ze źródłem · XII 2026
 
-56. [Gmina Przechlewo, szlaki rowerowe](https://przechlewo.pl/strona/rowerowe) · PL  
+57. [Gmina Przechlewo, szlaki rowerowe](https://przechlewo.pl/strona/rowerowe) · PL  
    Trasa „Ornitologiczna”, nr 7, 16 km: Przechlewo, Rudniki, Pakotulsko, Dolinka — Sprawdzono ze źródłem · XII 2026
 
-57. [Bibliografia historii Prus Zachodnich (Bayerische Staatsbibliothek)](https://www.digitale-sammlungen.de/de/view/bsb00096715?page=336) · DE  
+58. [Bibliografia historii Prus Zachodnich (Bayerische Staatsbibliothek)](https://www.digitale-sammlungen.de/de/view/bsb00096715?page=336) · DE  
    S. 336, poz. 3680–3681: hasła E. Kloskowskiego (1975) i M. Vollacka (1974) o wsi — Tekst rozpoznany maszynowo · XII 2026
 
-58. [Rozlewisko Brdy, fotografia: nocnalunatyczka, Wikimedia Commons, licencja CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:Rozlewisko_Brdy_-_panoramio.jpg) · FOTO  
+59. [Rozlewisko Brdy, fotografia: nocnalunatyczka, Wikimedia Commons, licencja CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:Rozlewisko_Brdy_-_panoramio.jpg) · FOTO  
    Zdjęcie z 5 czerwca 2010 roku. Kadr przycięty. Miejsce leży około pięciu kilometrów na północ od Rudnik. — Sprawdzono ze źródłem · XII 2026
 
-59. [Opis królewszczyzn w województwach chełmińskim, pomorskim i malborskim w roku 1664, wyd. J. Paczkowski, Toruń 1938](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) · PL  
+60. [Opis królewszczyzn w województwach chełmińskim, pomorskim i malborskim w roku 1664, wyd. J. Paczkowski, Toruń 1938](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) · PL  
    S. 175 (obraz 193): „Młyn Plastermel. Na rzece Koczalskiej. Koło w nim jedno. Młynarz Marcin Szulc”. Młyny starostwa człuchowskiego opisano na s. 173–178. Folwark Hamer (s. 166) i młyn Hamer (s. 176) to Hammer koło Koczały. Inwentarz z 1748 roku wymienia go osobno, obok folwarku Izerhammerskiego (s. 207 i 208). — Sprawdzono ze źródłem · XII 2026
 
-60. [Wikipedia: Nadleśnictwo Niedźwiady](https://pl.wikipedia.org/wiki/Nadle%C5%9Bnictwo_Nied%C5%BAwiady) · PL  
+61. [Wikipedia: Nadleśnictwo Niedźwiady](https://pl.wikipedia.org/wiki/Nadle%C5%9Bnictwo_Nied%C5%BAwiady) · PL  
    Suszka to dawny Pflastermühl. — Sprawdzono ze źródłem · XII 2026
 
-61. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+62. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich miejscowości z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
