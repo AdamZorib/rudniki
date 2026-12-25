@@ -60,7 +60,7 @@ W XIX wieku wieś urosła do ponad trzystu osób. Miała jedną klasę i jedne
 
 ### Co piąty
 
-W marcu 1830 roku w Eisenhammer leżało 36 chorych. To była piąta część wsi. Urzędnicy pisali o [gorączce nerwowej](https://adamzorib.github.io/czarne/slownik.html#goraczkanerwowa). Winili ciasne izby, zepsute powietrze i złe jedzenie. [12](https://www.digitale-sammlungen.de/de/view/bsb10013906?page=607) W kwietniu było już 48 zachorowań. Siedem osób zmarło. Chorzy dostali pomoc lekarza, a najbiedniejsi także jedzenie. [13](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=104)
+W marcu 1830 roku w Eisenhammer leżało 36 chorych. To była piąta część wsi. Urzędnicy pisali o [gorączce nerwowej](https://adamzorib.github.io/czarne/slownik.html#goraczka). Winili ciasne izby, zepsute powietrze i złe jedzenie. [12](https://www.digitale-sammlungen.de/de/view/bsb10013906?page=607) W kwietniu było już 48 zachorowań. Siedem osób zmarło. Chorzy dostali pomoc lekarza, a najbiedniejsi także jedzenie. [13](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=104)
 
 ### Od porucznika do robotnika
 
@@ -166,7 +166,7 @@ Rudniki pasują do żelaznego młota, bo w nazwie jest ruda. Czy ktoś o tym w
 
 ### Trzydzieści trzy i sześć
 
-14 września 1947 roku mieszkały tu 33 rodziny polskie i sześć ukraińskich. [43](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) Ukraińców przesiedlono w tamtym roku w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#wisla). Skąd dokładnie przyjechali, nie wiemy. O Polakach też nie wiemy skąd.
+14 września 1947 roku mieszkały tu 33 rodziny polskie i sześć ukraińskich. [43](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) Ukraińców przesiedlono w tamtym roku w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). Skąd dokładnie przyjechali, nie wiemy. O Polakach też nie wiemy skąd.
 
 W 1948 roku do gromady Rudniki należały trzy leśniczówki: Przełomy, Mostek i Pstrągi. Było też nadleśnictwo Rudawa i osiedle Leśna Góra. [44](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb)
 
