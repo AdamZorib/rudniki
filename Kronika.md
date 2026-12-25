@@ -72,7 +72,9 @@ W 1853 roku Christian Schulz z Eisenhammer napisał do sejmu w Berlinie. By�
 
 ### Sto trzydzieści jeden dzieci
 
-W tym samym roku stałym nauczycielem został tu August Bleske. [16](https://www.digitale-sammlungen.de/de/view/bsb10014925?page=134) W 1887 roku nadal uczył. Miał 63 lata, jedną klasę i 131 uczniów. Drugiego nauczyciela nie było. [20](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n124/mode/1up)
+W tym samym roku stałym nauczycielem został tu August Bleske. [16](https://www.digitale-sammlungen.de/de/view/bsb10014925?page=134) Na początku 1887 roku nadal uczył. Miał 63 lata, jedną klasę i 131 uczniów. Drugiego nauczyciela nie było. [20](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n124/mode/1up)
+
+Wiosną 1887 roku urząd szukał do Eisenhammer nowego nauczyciela. Miał być katolikiem. [64](https://www.digitale-sammlungen.de/de/view/bsb11575913?page=235) Bleske pewnie odchodził. Uczył tu trzydzieści cztery lata. [16](https://www.digitale-sammlungen.de/de/view/bsb10014925?page=134)
 
 W 1871 roku spis zapytał o czytanie i pisanie. Umiało to 128 mieszkańców powyżej dziesięciu lat. Nie umiało 91. [17](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498)
 
@@ -94,6 +96,24 @@ Głosowanie się nie zaczęło. Według skargi czekano godzinę, żeby skrzykną
 
 Skarga na wybory w Szczytnie, po niemiecku Ziethen. Początek przesunięto „um eine Stunde”, o godzinę. [6](https://www.digitale-sammlungen.de/de/view/bsb11365840?page=970)
 
+### Jezioro prawie nie do zdobycia
+
+Latem 1887 roku botanik Robert Caspary z Królewca badał jeziora powiatu, dzień po dniu. 5 września stanął nad Hartsee, na wschód od Eisenhammer. Brzeg był tak podmokły, że zapisał: „prawie niedostępne”. Nazajutrz wrócił. Opłynął tylko południową stronę. Znalazł tam skalnicę torfowiskową, roślinę mokradeł. [63](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=103)
+
+### Podpis poświadczony
+
+W kwietniu 1890 roku gazeta w Toruniu wydrukowała reklamę pigułek szwajcarskich. Było w niej podziękowanie z Eisenhammer. „Moje długie cierpienie żołądka i brak apetytu” całkiem minęły, zapewniał podpis: P. Schnase. Obok dodano, że podpis jest poświadczony. Pudełko kosztowało w aptece markę. W środku były między innymi aloes, piołun i goryczka. [65](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72212886/page/n2)
+
+![Najlepszy i najtańszy środek domowy](assets/pigulki-1890.webp)
+
+Reklama z gazety z Torunia. P. Schnase z Eisenhammer poleca pigułki na żołądek. Kwiecień 1890 roku. [65](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72212886/page/n2)
+
+Czy pigułki naprawdę pomogły, nie wiemy. Reklamę drukowano długo. Jesienią 1892 roku to samo podziękowanie czytali ludzie w Elblągu. [66](https://archive.org/details/dlibra.bibliotekaelblaska.pl.237.10991253/page/n2)
+
+### Wdowa Heldt
+
+Jesienią 1890 roku zmarła tu siedemdziesięcioletnia wdowa Heldt. Gazeta napisała, że kilka dni wcześniej pobiło ją kijami małżeństwo ze wsi. Oboje mieli ponad siedemdziesiąt lat. Wszczęto przeciw nim sprawę karną. [67](https://archive.org/details/dlibra.bibliotekaelblaska.pl.283.10000663/page/n4) O co poszło i jaki był wyrok, nie wiemy.
+
 ### Owca, która wolała las
 
 Rzeźnikowi z Eisenhammer uciekła do lasu owca. Zdziczała i zaczęła unikać ludzi. Często widywano ją „w towarzystwie dzikiej zwierzyny”. W październiku 1895 roku gazeta napisała, że zastrzelił ją leśniczy „v. R.”. [24](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_242_257541/page/n1/mode/1up) Leśniczym był tu wtedy von Radziewski, więc to pewnie on. [23](https://www.digitale-sammlungen.de/de/view/bsb11660780?page=92)
@@ -101,6 +121,20 @@ Rzeźnikowi z Eisenhammer uciekła do lasu owca. Zdziczała i zaczęła unika�
 ![Owca](assets/owca-1895.webp)
 
 Notatka z gazety z Grudziądza o owcy rzeźnika z Eisenhammer. [24](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_242_257541/page/n1/mode/1up)
+
+Niecały rok po owcy, we wrześniu 1896 roku, pomocnik leśny Glienke sprzedawał psa. Wyżeł miał półtora roku i był dobrze ułożony. Glienke pisał, że nie ma okazji uczyć go dalej. Chciał za niego 20 marek. [68](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_205_257768/page/n9)
+
+![Wyżeł na sprzedaż](assets/pies-1896.webp)
+
+Pomocnik leśny Glienke z Eisenhammer sprzedaje psa za 20 marek. Gazeta z Grudziądza, wrzesień 1896 roku. [68](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_205_257768/page/n9)
+
+Leśniczy von Radziewski zmarł najpóźniej latem 1898 roku. Od 1 października jego miejsce miał zająć Hentschel. [69](https://archive.org/details/pbc.gda.pl.X_533_2_1898_nr202/page/n8)
+
+### Złote rośliny
+
+W lipcu 1907 roku Fritz Römer, nauczyciel z Połczyna, wędrował po powiecie i spisywał rośliny. Prawie cały czas padało. 20 lipca, ostatniego dnia, wracał przez Eisenhammer. W lesie sosnowym na północ od wsi rosły korzeniówki, smukłe i złotożółte. [70](https://archive.org/details/jahresbericht00veregoog/page/n141)
+
+Römer zapisał też, że na południe od leśniczówki Forstbrück budowano właśnie szosę przez Brdę. [70](https://archive.org/details/jahresbericht00veregoog/page/n141)
 
 ### Te same nazwiska
 
@@ -256,9 +290,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1887** — Jeden nauczyciel i 131 uczniów. [20](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n124/mode/1up)
 
+**5–6 IX 1887** — Botanik Caspary bada Hartsee. [63](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=103)
+
+**IV 1890** — P. Schnase poleca pigułki na żołądek. [65](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72212886/page/n2)
+
 **III 1891** — Zapowiedź nowej szkoły w Pakotulsku. [21](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_053_245466/page/n1/mode/1up)
 
 **X 1895** — Leśniczy strzela do zdziczałej owcy. [24](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_242_257541/page/n1/mode/1up)
+
+**20 VII 1907** — Fritz Römer wraca przez wieś. [70](https://archive.org/details/jahresbericht00veregoog/page/n141)
 
 **1909** — Kościński opisuje Zielony Most. [3](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
 
@@ -326,6 +366,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **August Bleske** — nauczyciel w latach 1853–1887, może dłużej
 
 **von Radziewski** — leśniczy, 1894 rok
+
+**Glienke i Hentschel** — pomocnik leśny z 1896 roku i leśniczy wyznaczony w 1898 roku
+
+**Fritz Römer** — nauczyciel z Połczyna, spisywał rośliny w 1907 roku
 
 **Franz Michalke i Theodor Schnase** — żołnierze, nie wrócili z pierwszej wojny
 
@@ -628,6 +672,30 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 62. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich miejscowości z portalu. — Sprawdzono ze źródłem · XII 2026
+
+63. [J. Abromeit, sprawozdanie z badania wód powiatu człuchowskiego przez profesora Caspary’ego, Schriften der Physikalisch-ökonomischen Gesellschaft zu Königsberg, 1888](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=103) · DE  
+   S. 91: 5 i 6 IX 1887, Hartsee na wschód od Eisenhammer, przenosiny do Eisenbrück. — Odczyt ze skanu · XII 2026
+
+64. [Amts-Blatt der Königlichen Regierung zu Marienwerder, nr 13, 30 III 1887](https://www.digitale-sammlungen.de/de/view/bsb11575913?page=235) · DE  
+   S. 120, wolne posady: zwolni się posada nauczyciela w Eisenhammer; zgłaszać się mają nauczyciele katoliccy. — Odczyt ze skanu · XII 2026
+
+65. [Thorner Ostdeutsche Zeitung, nr 96, 25 IV 1890](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72212886/page/n2) · DE  
+   Reklama pigułek szwajcarskich aptekarza Richarda Brandta z podziękowaniem P. Schnase z „Eisenhammer b. Prechlau”. — Odczyt ze skanu · XII 2026
+
+66. [Altpreußische Zeitung (Elbląg), nr 237, 9 X 1892](https://archive.org/details/dlibra.bibliotekaelblaska.pl.237.10991253/page/n2) · DE  
+   Ta sama reklama z podziękowaniem P. Schnase, pod tytułem „Man prüfe die Anerkennung und urtheile”. — Odczyt ze skanu · XII 2026
+
+67. [Dodatek do Altpreußische Zeitung (Elbląg), nr 283, 3 XII 1890](https://archive.org/details/dlibra.bibliotekaelblaska.pl.283.10000663/page/n4) · DE  
+   Z powiatu Schlochau, 29 listopada: małżonkowie Zawatzki z Eisenhammer pobili kijami 70-letnią wdowę Heldt, która po kilku dniach zmarła; śledztwo wszczęto. — Odczyt ze skanu · XII 2026
+
+68. [Der Gesellige (Grudziądz), nr 205, 1 IX 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_205_257768/page/n9) · DE  
+   Ogłoszenie nr 9441: Glienke, królewski pomocnik leśny w Eisenhammer, sprzedaje półtorarocznego wyżła za 20 marek. — Odczyt ze skanu · XII 2026
+
+69. [Danziger Neueste Nachrichten, nr 202, 30 VIII 1898, 2. dodatek](https://archive.org/details/pbc.gda.pl.X_533_2_1898_nr202/page/n8) · DE  
+   Zmiany w leśnictwie: posada w Eisenhammer po śmierci leśniczego v. Radziewskiego przechodzi od 1 X 1898 na Hentschela. — Odczyt ze skanu · XII 2026
+
+70. [Jahres-Bericht des Preußischen Botanischen Vereins: F. Römer, badania roślin w powiecie Schlochau w lipcu 1907](https://archive.org/details/jahresbericht00veregoog/page/n141) · DE  
+   S. 58: 20 lipca Römer wracał przez wieś Eisenhammer; w sosnowym lesie na północ od wsi rosła korzeniówka. S. 51 (skan n134): prawie cały czas padało. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
