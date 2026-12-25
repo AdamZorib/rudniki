@@ -58,6 +58,12 @@ W 1920 roku polski spis nazw podał obok Zielonego Mostu jeszcze jedną: Żela
 
 W XIX wieku wieś urosła do ponad trzystu osób. Miała jedną klasę i jednego nauczyciela. Na głosowanie szło się siedem kilometrów.
 
+### Książka z Królewca
+
+W 1823 roku wydrukowano w Królewcu starą kronikę o Krzyżakach i ich wojnach. Na początku książki jest lista tych, którzy ją zamówili. Stoi na niej „Die Dorfschule zu Eisenhammer”, najpewniej szkoła wiejska w dzisiejszych Rudnikach. [71](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=35) To najstarszy ślad tutejszej szkoły, jaki mamy.
+
+Wiejskich szkół jest na tej liście pięćdziesiąt dziewięć. [71](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=35) [Czterdzieści trzy](https://adamzorib.github.io/czarne/szkoly.html#kronika1823) to najpewniej wsie z naszego portalu. Kto zdecydował o zakupie i kto zapłacił, nie wiemy.
+
 ### Co piąty
 
 W marcu 1830 roku w Eisenhammer leżało 36 chorych. To była piąta część wsi. Urzędnicy pisali o [gorączce nerwowej](https://adamzorib.github.io/czarne/slownik.html#goraczka). Winili ciasne izby, zepsute powietrze i złe jedzenie. [12](https://www.digitale-sammlungen.de/de/view/bsb10013906?page=607) W kwietniu było już 48 zachorowań. Siedem osób zmarło. Chorzy dostali pomoc lekarza, a najbiedniejsi także jedzenie. [13](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=104)
@@ -273,6 +279,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1748** — „Folwark Izerhammerski” i sześć nazwisk. [2](https://polona.pl/preview/2a4d8dfa-6443-4eb0-b336-eebccde3c317)
 
 **1789** — Wieś królewska, osiem dymów. [10](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=197)
+
+**1823** — Szkoła w Rudnikach zamawia kronikę wydaną w Królewcu. [71](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=35)
 
 **III–IV 1830** — Gorączka: 48 chorych, siedem osób umiera. [13](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=104)
 
@@ -696,6 +704,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 70. [Jahres-Bericht des Preußischen Botanischen Vereins: F. Römer, badania roślin w powiecie Schlochau w lipcu 1907](https://archive.org/details/jahresbericht00veregoog/page/n141) · DE  
    S. 58: 20 lipca Römer wracał przez wieś Eisenhammer; w sosnowym lesie na północ od wsi rosła korzeniówka. S. 51 (skan n134): prawie cały czas padało. — Odczyt ze skanu · XII 2026
+
+71. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, wyd. J. Voigt i F. W. Schubert, Królewiec 1823, lista zamawiających](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=35) · DE  
+   S. XXIX: „Die Dorfschule zu Eisenhammer”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
