@@ -86,6 +86,8 @@ W 1871 roku spis zapytał o czytanie i pisanie. Umiało to 128 mieszkańców
 
 Część dzieci przychodziła z [Pakotulska](https://adamzorib.github.io/pakotulsko/). Najdłuższa droga do szkoły miała siedem kilometrów. W marcu 1891 roku gazeta zapowiedziała, że Pakotulsko dostanie własną. [21](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_053_245466/page/n1/mode/1up)
 
+Jeszcze dalej miało czworo dzieci leśniczego z Fuchsbruch. Według gazety z maja 1894 roku szły do szkoły w Eisenhammer dziesięć kilometrów. O szkole bliżej, w Hammer, kiedyś mówiono. Potem o niej ucichło. [72](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_120_246892/page/n4)
+
 ![Siedem kilometrów do szkoły](assets/szkola-1891.webp)
 
 Gazeta z Grudziądza zapowiada nową szkołę w Pakotulsku, po niemiecku Pagdanzig. [21](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_053_245466/page/n1/mode/1up)
@@ -707,6 +709,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 71. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, wyd. J. Voigt i F. W. Schubert, Królewiec 1823, lista zamawiających](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=35) · DE  
    S. XXIX: „Die Dorfschule zu Eisenhammer”. — Odczyt ze skanu · XII 2026
+
+72. [„Der Gesellige”, Grudziądz, nr 120, 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_120_246892/page/n4) · DE  
+   Wiadomość z powiatu człuchowskiego z 25 maja: droga dzieci leśniczego do szkoły — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
