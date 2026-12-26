@@ -22,15 +22,15 @@ Koła obracała najpewniej woda ze strugi, nad którą leży wieś. Umowa o tym
 
 Nazwa mówi o żelazie, a umowa mówi o miedzi. Gdy Wärner robił dla zamku coś nowego, mógł wziąć najwyżej 18 groszy za funt. Gdy dostał z zamku starą miedź do przerobienia, tylko cztery grosze. [1](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) Czy kuto tu także żelazo, nie wiemy.
 
-Jedno było dla niego dobre. Po trzech latach mógł odejść. Nikt nie miał prawa go zatrzymać ani zmusić do poddańczej służby. Musiał tylko zapłacić czynsz i oddać narzędzia w pewne ręce. Zarządca Pląskowski obiecał też, że zamek nie będzie mu przeszkadzał w rzemiośle. [1](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+Po trzech latach Wärner mógł odejść. Nikt nie miał prawa go zatrzymać ani zmusić do poddańczej służby. Musiał tylko zapłacić czynsz i oddać narzędzia w pewne ręce. Zarządca Pląskowski obiecał też, że zamek nie będzie mu przeszkadzał w rzemiośle. [1](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
 Kto założył kuźnicę i kiedy? Tego nie wiemy. Była starsza niż umowa, bo Wärner dostał ją z ziemią i łąkami, które „dawniej do niej należały”. [1](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
 Wyżej nad strugą był młyn z tartakiem, dzisiejsza Suszka. [11](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) [63](https://pl.wikipedia.org/wiki/Nadle%C5%9Bnictwo_Nied%C5%BAwiady) W 1664 roku urzędnicy króla zapisali, że „dla wyrwania tamy pusto stoi”. O kuźnicy za Przechlewem nie znaleźliśmy w tym spisie ani słowa. Jest w nim folwark Hamer, ale to inne miejsce, koło [Koczały](https://adamzorib.github.io/koczala/). [62](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) [2](https://polona.pl/preview/2a4d8dfa-6443-4eb0-b336-eebccde3c317)
 
-### Sześć nazwisk
+### Folwark i sześć nazwisk
 
-W 1748 roku spisano majątek starostwa. Jest w nim „Folwark Izerhammerski”. O kuciu nie ma już ani słowa. Mieszkali tu Martyn Sznaz, Ertman Kamyszkie, Matysowa Flatogowa, Andreas Michałki, Hanc Kopkie i Hanc Michałk. [2](https://polona.pl/preview/2a4d8dfa-6443-4eb0-b336-eebccde3c317) Trzy z tych nazwisk jeszcze w tej kronice wrócą.
+W 1748 roku spisano majątek starostwa. Jest w nim „Folwark Izerhammerski”. O kuciu nie ma już ani słowa. Mieszkali tu Martyn Sznaz, Ertman Kamyszkie, Matysowa Flatogowa, Andreas Michałki, Hanc Kopkie i Hanc Michałk. [2](https://polona.pl/preview/2a4d8dfa-6443-4eb0-b336-eebccde3c317) Podobne nazwiska mieli później Schnase i Michalke oraz Komischke.
 
 ![„Folwark Izerhammerski”](assets/folwark-1748.webp)
 
@@ -46,7 +46,7 @@ Mapa z pomiarów z lat 1796–1802. Skrót „T.O.” obok nazwy oznacza smola
 
 Po polsku wieś nazywała się inaczej: Zielony Most. Najstarszy zapis, jaki znamy, pochodzi z 1879 roku. [5](https://polona.pl/preview/f417abaa-b712-4931-8517-c0825c127c3c) Skąd ta nazwa, nikt nie wyjaśnił. Czy most był naprawdę zielony, też nie wiemy.
 
-Historyk Konstanty Kościński opisał Zielony Most w 1909 roku. Była tu [barć](https://adamzorib.github.io/czarne/slownik.html#barc), ale w 1737 roku została mocno zniszczona, razem z innymi. Starostwo dało więc osadnikom ziemię na zapomogę. Kawałek dostał Jan Jakób Semrau. O kuźnicy Kościński tylko się domyślał, „bo nazwa niemiecka »Eisenhammer« wskazuje na to”. [3](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) Umowy z Wärnerem nie wspomniał. Zgadł dobrze.
+Historyk Konstanty Kościński opisał Zielony Most w 1909 roku. Była tu [barć](https://adamzorib.github.io/czarne/slownik.html#barc), ale w 1737 roku została mocno zniszczona, razem z innymi. Starostwo dało więc osadnikom ziemię na zapomogę. Kawałek dostał Jan Jakób Semrau. O kuźnicy Kościński tylko się domyślał, „bo nazwa niemiecka »Eisenhammer« wskazuje na to”. [3](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) Umowy z Wärnerem nie wspomniał.
 
 ![Zielony most](assets/zielony-most-1909.webp)
 
@@ -64,7 +64,7 @@ W 1823 roku wydrukowano w Królewcu starą kronikę o Krzyżakach i ich woj
 
 Wiejskich szkół jest na tej liście pięćdziesiąt dziewięć. [73](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=35) [Czterdzieści trzy](https://adamzorib.github.io/czarne/szkoly.html#kronika1823) to najpewniej wsie z naszego portalu. Kto zdecydował o zakupie i kto zapłacił, nie wiemy.
 
-### Co piąty
+### Gorączka nerwowa
 
 W marcu 1830 roku w Eisenhammer leżało 36 chorych. To była piąta część wsi. Urzędnicy pisali o [gorączce nerwowej](https://adamzorib.github.io/czarne/slownik.html#goraczka). Winili ciasne izby, zepsute powietrze i złe jedzenie. [12](https://www.digitale-sammlungen.de/de/view/bsb10013906?page=607) W kwietniu było już 48 zachorowań. Siedem osób zmarło. Chorzy dostali pomoc lekarza, a najbiedniejsi także jedzenie. [13](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=104)
 
@@ -78,21 +78,9 @@ W 1853 roku Christian Schulz z Eisenhammer napisał do sejmu w Berlinie. By�
 
 ### Sto trzydzieści jeden dzieci
 
-W 1853 roku stałym nauczycielem został tu August Bleske. [16](https://www.digitale-sammlungen.de/de/view/bsb10014925?page=134) Na początku 1887 roku nadal uczył. Miał 63 lata, jedną klasę i 131 uczniów. Drugiego nauczyciela nie było. [20](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n124/mode/1up)
+W marcu 1842 roku nauczycielem został tu Johann Nitzke. [15](https://www.digitale-sammlungen.de/de/view/bsb10014914?page=378) W 1853 roku stałą posadę dostał August Bleske. [16](https://www.digitale-sammlungen.de/de/view/bsb10014925?page=134) W 1871 roku spis zapytał o czytanie i pisanie. Umiało to 128 mieszkańców powyżej dziesięciu lat. Nie umiało 91. [17](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) Na początku 1887 roku Bleske nadal uczył. Miał 63 lata, jedną klasę i 131 uczniów. Drugiego nauczyciela nie było. [20](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n124/mode/1up)
 
 Wiosną 1887 roku urząd szukał do Eisenhammer nowego nauczyciela. Miał być katolikiem. [66](https://www.digitale-sammlungen.de/de/view/bsb11575913?page=235) Bleske pewnie odchodził. Uczył tu trzydzieści cztery lata. [16](https://www.digitale-sammlungen.de/de/view/bsb10014925?page=134) W marcu 1896 i w marcu 1902 roku gazety znów podawały, że posada w Eisenhammer jest wolna. Za każdym razem była to posada dla katolika. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_068_257572) [94](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528784)
-
-W 1871 roku spis zapytał o czytanie i pisanie. Umiało to 128 mieszkańców powyżej dziesięciu lat. Nie umiało 91. [17](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498)
-
-Część dzieci przychodziła z [Pakotulska](https://adamzorib.github.io/pakotulsko/). Najdłuższa droga do szkoły miała siedem kilometrów. W marcu 1891 roku gazeta zapowiedziała, że Pakotulsko dostanie własną. [21](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_053_245466/page/n1/mode/1up)
-
-Jeszcze dalej miało czworo dzieci leśniczego z Fuchsbruch. Według gazety z maja 1894 roku szły do szkoły w Eisenhammer dziesięć kilometrów. O szkole bliżej, w Hammer, kiedyś mówiono. Potem o niej ucichło. [74](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_120_246892/page/n4)
-
-![Siedem kilometrów do szkoły](assets/szkola-1891.webp)
-
-Gazeta z Grudziądza zapowiada nową szkołę w Pakotulsku, po niemiecku Pagdanzig. [21](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_053_245466/page/n1/mode/1up)
-
-14 marca 1876 roku urodził się tu Joseph Ziegenhagen. Skończył gimnazjum w Chojnicach, potem seminarium w Pelplinie. W 1901 roku został księdzem, a trzy lata później uczył religii w gimnazjum w Lubawie. [26](https://archive.org/details/kpbc.umk.pl.1293_lubawa_einunddreizigster_jahresbericht_1905_001_234557)
 
 ### Sąd gdzie indziej
 
@@ -108,9 +96,13 @@ Po polsku: huta szkła pracuje. Ogłoszenie o sprzedaży huty w Żołnie, maj 
 
 Od 1 sierpnia 1874 roku hutę prowadzili kupcy Otto August i Carl Wilhelm Beckerowie. [86](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GPTC2IKZ4GZSSORWBM7B6WDCUYYWSVOL?issuepage=10) Ziemia należała do państwa. W 1884 roku urząd w Kwidzynie szukał dzierżawcy na 24 lata, na ponad 28 hektarów. Pisał, że huta leży 32 kilometry od Człuchowa i około 20 od najbliższej stacji. [89](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WG3SZKCSXRIZMNWT62X6SOTWMYTMKKZ5?issuepage=7) Kto wygrał przetarg, nie wiemy. Firmę Beckerów wykreślono 3 kwietnia 1905 roku. [87](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VAIREXERWVYZ6Y3LXJ3YZP7QFNFLTMOZ?issuepage=31) Kiedy zgasł ostatni piec, też nie wiemy.
 
-### Godzina
+### Ksiądz z Eisenhammer
 
-W październiku 1876 roku wybierano elektorów, czyli ludzi, którzy mieli potem wybrać posłów. Głosowano w [Szczytnie](https://adamzorib.github.io/szczytno/#wybory). Z Eisenhammer też było to siedem kilometrów. W skardze napisano, że ludzie przyszli licznie i na czas. [6](https://www.digitale-sammlungen.de/de/view/bsb11365840?page=970)
+14 marca 1876 roku urodził się tu Joseph Ziegenhagen. Skończył gimnazjum w Chojnicach, potem seminarium w Pelplinie. W 1901 roku został księdzem, a trzy lata później uczył religii w gimnazjum w Lubawie. [26](https://archive.org/details/kpbc.umk.pl.1293_lubawa_einunddreizigster_jahresbericht_1905_001_234557)
+
+### Godzina czekania na głosowanie
+
+W październiku 1876 roku wybierano elektorów, czyli ludzi, którzy mieli potem wybrać posłów. Głosowano w [Szczytnie](https://adamzorib.github.io/szczytno/#wybory). Z Eisenhammer było to siedem kilometrów. W skardze napisano, że ludzie przyszli licznie i na czas. [6](https://www.digitale-sammlungen.de/de/view/bsb11365840?page=970)
 
 Głosowanie się nie zaczęło. Według skargi czekano godzinę, żeby skrzyknąć z dworu wyborców drugiej strony. Skarżący twierdzili, że stracili przez to dwóch elektorów. Podali nawet świadka. Komisja sejmowa odpowiedziała, że przepisy nie każą zaczynać dokładnie o ogłoszonej godzinie. Dodała, że skarżący „wyraźnie idą za daleko”, gdy widzą w tym podstęp. [6](https://www.digitale-sammlungen.de/de/view/bsb11365840?page=970)
 
@@ -118,7 +110,7 @@ Głosowanie się nie zaczęło. Według skargi czekano godzinę, żeby skrzykną
 
 Skarga na wybory w Szczytnie, po niemiecku Ziethen. Początek przesunięto „um eine Stunde”, o godzinę. [6](https://www.digitale-sammlungen.de/de/view/bsb11365840?page=970)
 
-### Kowal z listy
+### Kowal wezwany przez sąd
 
 Johann August Schnase urodził się w Eisenhammer 16 sierpnia 1855 roku. Był kowalem. Ostatni znany adres miał w Berlinie. Należał do landwery, czyli do starszych rezerwistów, a tym nie wolno było wyjechać z kraju bez pozwolenia. W styczniu 1884 roku sąd wezwał go przez gazetę, bo zarzucano mu właśnie to. Na liście było 104 mężczyzn. Mieli przyjść 7 czerwca o dziesiątej rano do sądu na berlińskim Moabicie, pokój numer 10. [92](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SHJAU2OC5C7LXHGFTPPBHRJDVII3UXSQ?issuepage=5) Czy ktoś przyszedł, nie wiemy.
 
@@ -126,13 +118,13 @@ Johann August Schnase urodził się w Eisenhammer 16 sierpnia 1855 roku. Był 
 
 W środku kowal Schnase, urodzony 16 sierpnia 1855 roku w Eisenhammer. Z listy sądu w Berlinie. [92](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SHJAU2OC5C7LXHGFTPPBHRJDVII3UXSQ?issuepage=5)
 
-Podobne nazwisko jest w spisie z 1748 roku. Mieszkał tu wtedy Martyn Sznaz. [2](https://polona.pl/preview/2a4d8dfa-6443-4eb0-b336-eebccde3c317) Czy to ta sama rodzina, nie wiemy.
+O nazwiskach Sznaz i Schnase piszemy przy listach strat.
 
 ### Jezioro prawie nie do zdobycia
 
 Latem 1887 roku botanik Robert Caspary z Królewca badał jeziora powiatu, dzień po dniu. 5 września stanął nad Hartsee, na wschód od Eisenhammer. Brzeg był tak podmokły, że zapisał: „prawie niedostępne”. Nazajutrz wrócił. Opłynął tylko południową stronę. Znalazł tam skalnicę torfowiskową, roślinę mokradeł. [65](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=103)
 
-### Podpis poświadczony
+### Pigułki na żołądek
 
 W kwietniu 1890 roku gazeta w Toruniu wydrukowała reklamę pigułek szwajcarskich. Było w niej podziękowanie z Eisenhammer. „Moje długie cierpienie żołądka i brak apetytu” całkiem minęły, zapewniał podpis: P. Schnase. Obok dodano, że podpis jest poświadczony. Pudełko kosztowało w aptece markę. W środku były między innymi aloes, piołun i goryczka. [67](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72212886/page/n2)
 
@@ -146,11 +138,21 @@ Czy pigułki naprawdę pomogły, nie wiemy. Reklamę drukowano długo. Jesienią
 
 Jesienią 1890 roku zmarła tu siedemdziesięcioletnia wdowa Heldt. Gazeta napisała, że kilka dni wcześniej pobiło ją kijami małżeństwo ze wsi. Oboje mieli ponad siedemdziesiąt lat. Wszczęto przeciw nim sprawę karną. [69](https://archive.org/details/dlibra.bibliotekaelblaska.pl.283.10000663/page/n4) O co poszło i jaki był wyrok, nie wiemy.
 
-### Szkoła czy mieszkanie
+### Spór o lokal wyborczy
 
 2 grudnia 1890 roku wybierano posła do parlamentu w Berlinie. W okręgu numer 33 głosowano w [Pakotulsku](https://adamzorib.github.io/pakotulsko/), w mieszkaniu przewodniczącego komisji. Ksiądz Welnitz z [Przechlewa](https://adamzorib.github.io/przechlewo/) i inni napisali skargę. Ich kandydat przegrał. Według nich lokal powinien być w szkole w Eisenhammer. [76](https://www.digitale-sammlungen.de/de/view/bsb11502814?page=898)
 
 Komisja parlamentu też się dziwiła, że lokal był na samym skraju okręgu. Uznała za mało prawdopodobne, że zabrakło sali albo że drogi były za złe. Zaproponowała jednak uznać wybór za ważny. O okręgach chciała tylko zawiadomić rząd pruski. [76](https://www.digitale-sammlungen.de/de/view/bsb11502814?page=898) Co było dalej, nie wiemy.
+
+### Daleka droga do szkoły
+
+Część dzieci przychodziła do szkoły w Eisenhammer z [Pakotulska](https://adamzorib.github.io/pakotulsko/#szkola). Najdłuższa droga miała siedem kilometrów. W marcu 1891 roku gazeta zapowiedziała, że Pakotulsko dostanie własną szkołę. [21](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_053_245466/page/n1/mode/1up)
+
+![Siedem kilometrów do szkoły](assets/szkola-1891.webp)
+
+Gazeta z Grudziądza zapowiada nową szkołę w Pakotulsku, po niemiecku Pagdanzig. [21](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_053_245466/page/n1/mode/1up)
+
+Jeszcze dalej miało czworo dzieci leśniczego z Fuchsbruch. Według gazety z maja 1894 roku szły do szkoły w Eisenhammer dziesięć kilometrów. O szkole bliżej, w Hammer, kiedyś mówiono. Potem o niej ucichło. [74](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_120_246892/page/n4)
 
 ### Owca, która wolała las
 
@@ -160,7 +162,9 @@ Rzeźnikowi z Eisenhammer uciekła do lasu owca. Zdziczała i zaczęła unika�
 
 Notatka z gazety z Grudziądza o owcy rzeźnika z Eisenhammer. [24](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_242_257541/page/n1/mode/1up)
 
-Niecały rok po owcy, we wrześniu 1896 roku, pomocnik leśny Glienke sprzedawał psa. Wyżeł miał półtora roku i był dobrze ułożony. Glienke pisał, że nie ma okazji uczyć go dalej. Chciał za niego 20 marek. [70](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_205_257768/page/n9)
+### Pies na sprzedaż i nowy leśniczy
+
+We wrześniu 1896 roku pomocnik leśny Glienke z Eisenhammer sprzedawał psa. Wyżeł miał półtora roku i był dobrze ułożony. Glienke pisał, że nie ma okazji uczyć go dalej. Chciał za niego 20 marek. [70](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_205_257768/page/n9)
 
 ![Wyżeł na sprzedaż](assets/pies-1896.webp)
 
@@ -196,7 +200,7 @@ Kawałek listy odznaczonych. Eisenhammer bei Prechlau to Rudniki koło Przechlew
 
 To najpewniej ten sam Herbert Saekel, który potem pisał książki. Urodził się w 1891 roku w Johannisthal, zmarł w 1943. [78](https://d-nb.info/gnd/116743190) W latach 1919–1920 był redaktorem pisma „Neues Rheinland” w Mönchengladbach. [79](https://de.wikipedia.org/wiki/Hans_Rudolf_Hartung) W 1921 roku wydał wiersze. W 1940 roku, w hitlerowskich Niemczech i w czasie następnej wojny, wydał dwa zeszyty o walce, po 32 strony. Jeden był o ataku z miotaczami ognia z marca 1918 roku, drugi o granatach ręcznych. [78](https://d-nb.info/gnd/116743190) Co jeszcze robił w czasach nazizmu, nie wiemy. Gazeta z 1915 roku nie podała, kiedy się urodził, więc pewności nie ma.
 
-### Te same nazwiska
+### Listy strat
 
 Na niemieckich listach strat z pierwszej wojny jest co najmniej 38 żołnierzy z Eisenhammer. Przy siedmiu stoi, że żołnierz nie żyje. To Albert Patzlaff, Theodor Schnase, Josef Hoffmann, Franz Michalke, Albert von Wedelstädt, Robert Warnke i Johann Schulz. [29](https://doi.org/10.5281/zenodo.18330751)
 
@@ -206,7 +210,7 @@ W 1748 roku mieszkali tu Sznaz i Michałki. [2](https://polona.pl/preview/2a4
 
 Po pierwszej wojnie wieś została w Niemczech. O tych latach wiemy głównie z wykazów.
 
-### Jedno nazwisko
+### Przewodniczący gminy Komischke
 
 W kalendarzach powiatowych na lata 1927, 1928, 1931 i 1932 jest spis gmin. Przy Eisenhammer zawsze stoi ten sam przewodniczący: Komischke. Imienia nie podano. [33](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1927/140/) [34](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1928/165/) [35](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1931/171/) [37](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1932/142/) W 1748 roku mieszkał tu Ertman Kamyszkie. [2](https://polona.pl/preview/2a4d8dfa-6443-4eb0-b336-eebccde3c317) To pewnie to samo nazwisko, tylko zapisane po polsku. Czy ta sama rodzina, nie wiemy.
 
@@ -214,7 +218,7 @@ W kalendarzach powiatowych na lata 1927, 1928, 1931 i 1932 jest spis gmin. Prz
 
 Kalendarz powiatowy: Eisenhammer, 343 mieszkańców, przewodniczący gminy Komischke. Nagłówek i wiersze zestawiono z jednej strony. [35](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1931/171/)
 
-### Jedynka w tabeli
+### Szkoła i jeden żydowski uczeń
 
 W maju 1927 roku do szkoły chodziło 62 dzieci. Uczyło ich dwóch nauczycieli w dwóch klasach. Szkoła była katolicka, ale chodzili do niej też ewangelicy, razem dziewiętnaścioro. W rubryce „jüd.” stoi jedynka. To jeden żydowski chłopiec. [32](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112)
 
@@ -236,7 +240,7 @@ Podobny dług miał przy swojej ziemi robotnik leśny August Meyer z żoną Emm
 
 ### Wieś na mapie
 
-Mapa z lat trzydziestych pokazuje domy przy drodze i nad strugą. Struga nazywa się Hammer-Fließ, czyli potok od kuźnicy. [31](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg) Samej kuźnicy dawno już nie było. Na wschód ciągną się łąki pocięte rowami. Dalej jest osada Voßberg, czyli Lisia Góra. Po wojnie nazwano ją Leśną Górą. [31](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg) [45](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb)
+Mapa z lat trzydziestych pokazuje domy przy drodze i nad strugą. Struga nazywa się Hammer-Fließ, czyli potok od kuźnicy. [31](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg) Samej kuźnicy dawno już nie było. Na wschód ciągną się łąki pocięte rowami. Dalej jest osada Voßberg, czyli Lisia Góra. Do wsi przyłączono ją w 1874 roku. [9](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=287) Po wojnie nazwano ją Leśną Górą. [31](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg) [45](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb)
 
 ![Domy, struga i dwa cmentarze](assets/mapa.webp)
 
@@ -244,7 +248,7 @@ Krzyżyki oznaczają cmentarze: jeden u góry przy drodze, drugi z lewej na sk
 
 Na mapie są dwa cmentarze. [31](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg) Większy jest katolicki. Mniejszy, na skraju lasu, był ewangelicki. [40](https://poewangelicku.pl/przewodnik/dziedzictwo/rudniki-cmentarz.html) W 1993 roku nie było na nim ani jednego nagrobka. Rosły 33 lipy. Zostały słupy bramy i betonowa płyta z 1922 roku. Jest na niej nazwa wsi i liczba 786. [40](https://poewangelicku.pl/przewodnik/dziedzictwo/rudniki-cmentarz.html) Co znaczy ta liczba, nie wiadomo.
 
-### 28 lutego 1945
+### Wojsko radzieckie we wsi
 
 Wieś zajęła radziecka 19. armia. Było to 28 lutego 1945 roku, dzień po zajęciu Pakotulska. [41](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Kto wtedy jeszcze tu był i co się działo z mieszkańcami, nie wiemy. Żadnej relacji nie znaleźliśmy.
 
@@ -252,7 +256,7 @@ Wieś zajęła radziecka 19. armia. Było to 28 lutego 1945 roku, dzień po zaj
 
 Nowa nazwa przyszła z błędem. Nowy nauczyciel zastał klucze, ale nie zastał poprzednika.
 
-### Numer 118a
+### Pomyłka w urzędowym spisie
 
 28 kwietnia 1947 roku urząd wojewódzki w Szczecinie ogłosił nowe nazwy. Przy Rudnikach wydrukowano niemiecką nazwę Elsenau. Przy [Olszanowie](https://adamzorib.github.io/olszanowo/) wydrukowano Eisenhammer. Było na odwrót. [42](https://polona.pl/preview/c6677c81-d420-493b-9dfc-976a86b5c07e)
 
@@ -268,19 +272,19 @@ Rudniki wciśnięte między dwa numery. „Eisenhamer” ma tu tylko jedno „m�
 
 Rudniki pasują do żelaznego młota, bo w nazwie jest ruda. Czy ktoś o tym wtedy myślał, nie wiemy. Nie ma też dowodu, że kopano tu rudę.
 
-### Trzydzieści trzy i sześć
+### Polskie i ukraińskie rodziny
 
 14 września 1947 roku mieszkały tu 33 rodziny polskie i sześć ukraińskich. [44](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) Ukraińców przesiedlono w tamtym roku w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). Skąd dokładnie przyjechali, nie wiemy. O Polakach też nie wiemy skąd.
 
-W 1948 roku do gromady Rudniki należały trzy leśniczówki: Przełomy, Mostek i Pstrągi. Było też nadleśnictwo Rudawa i osiedle Leśna Góra. [45](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb)
+W 1948 roku do gromady Rudniki należały trzy leśniczówki: Przełomy, Mostek i Pstrągi. Było też nadleśnictwo Rudawa i osiedle Leśna Góra. [45](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb) W listopadzie 1954 roku ogłoszono, że gromada Rudniki wchodzi do gromady Przechlewo. [46](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754)
 
-### W siną dal
+### Klucze od szkoły
 
 Zenon Bogucki urodził się w 1940 roku w Równem, dziś w Ukrainie. W marcu 1945 roku przyjechał z rodzicami do [Czarnego](https://adamzorib.github.io/czarne/miasto/). Rodzice nie chodzili na zebrania, które urządzali Rosjanie. Za to wsadzono ich do pociągu na wschód. Sześć tygodni czekali w obozie w Olsztynie. Uratowało ich wstawiennictwo jakiegoś radzieckiego oficera. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82498)
 
 W 1958 roku Bogucki zaczął uczyć w [Krzemieniewie](https://adamzorib.github.io/krzemieniewo/). Potem trafił do Rudnik. Objął kierownictwo szkoły po poprzedniku. Tamten „oddał klucze od szkoły sołtysowi i poszedł w siną dal”. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82498) Dlaczego odszedł, gazeta nie napisała.
 
-### Ziemniaki
+### Nowa nauczycielka
 
 Po wojsku Bogucki uczył w Szczytnie, a potem znowu w Rudnikach. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82498) Około 1965 roku do tutejszej szkoły skierowano nową nauczycielkę, Alinę. Zgłosiła się do kierownika. Bogucki pracował akurat w polu, w ziemniakach. „Tak zaczęła się ich wielka miłość”, napisała po czterdziestu latach gazeta. Byli wtedy małżeństwem. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81769)
 
@@ -302,21 +306,21 @@ W 1974 roku został dyrektorem szkoły w [Przechlewie](https://adamzorib.githu
 
 Najpierw wieś straciła szkołę. Potem sklep. Sklep jednak wrócił, tylko na kołach.
 
-### Nie mogą się pozbierać
-
-Na początku 1985 roku partia miała w Przechlewie gminną konferencję. Referat chwalił partyjne zebrania, ale nie wszyscy się z nim zgodzili. Andrzej Barański miał kłopot z jedną wsią: „Mamy jednak i Rudniki, gdzie nie mogą się pozbierać członkowie partii, i my nie możemy się z nimi pozbierać”. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3320)
-
 ### Ani hektara dobrej ziemi
 
 W 1970 roku policzono pola. Było ich 108 hektarów. Dobrej ziemi nie było wcale. Większość miała klasę piątą, resztę zapisano jako czwartą gorszą i szóstą. [47](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100) W 1985 roku wieś stanęła w konkursie gospodarności. Przydzielono ją do grupy wsi „rozrzuconych, o słabych glebach”. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3373)
 
-### Czternaście punktów
+### Kłopot partii z Rudnikami
 
-We wrześniu 2003 roku wsie z gminy ścigały się w turnieju. Wygrały razem [Pawłówko](https://adamzorib.github.io/pawlowko/) i Dąbrowa. Miały po 109 punktów. Rudniki zdobyły czternaście i były ostatnie. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74584) Dwa lata później drużyny nie wystawiły. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81958) Trudno się dziwić. W całej wsi mieszkało wtedy około 65 osób. [57](https://www.polskawliczbach.pl/wies_Rudniki_przechlewo_pomorskie)
+Na początku 1985 roku partia miała w Przechlewie gminną konferencję. Referat chwalił partyjne zebrania, ale nie wszyscy się z nim zgodzili. Andrzej Barański miał kłopot z jedną wsią: „Mamy jednak i Rudniki, gdzie nie mogą się pozbierać członkowie partii, i my nie możemy się z nimi pozbierać”. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3320)
 
-### Siedem zwykłych, dwa kwadratowe
+### Ostatnie miejsce w turnieju
 
-Był piątek, zima 2006 roku. Koło przystanku stało kilka osób. Czekały na autobus, ale nie po to, żeby nim jechać. W środku był sklep. Na półkach leżały chleb, margaryna, papierosy, gazety, a nawet zabawki. Z przodu jechała łopata do śniegu. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81569)
+We wrześniu 2003 roku wsie z gminy ścigały się w turnieju. Wygrały razem [Pawłówko](https://adamzorib.github.io/pawlowko/) i Dąbrowa. Miały po 109 punktów. Rudniki zdobyły czternaście i były ostatnie. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74584) Dwa lata później drużyny nie wystawiły. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81958) W całej wsi mieszkało wtedy około 65 osób. [57](https://www.polskawliczbach.pl/wies_Rudniki_przechlewo_pomorskie)
+
+### Sklep w autobusie
+
+W piątek, zimą 2006 roku, przyjechał do Rudnik dziennikarz Piotr Furtak. Koło przystanku stało kilka osób. Czekały na autobus, ale nie po to, żeby nim jechać. W środku był sklep. Na półkach leżały chleb, margaryna, papierosy, gazety, a nawet zabawki. Z przodu jechała łopata do śniegu. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81569)
 
 Prowadził go Antoni Frieda razem z synem. Zaczynał ze wspólnikiem od małego mercedesa. Potem mieli robura, ale zimą się nie sprawdzał. Wtedy kupili autobus. „Był tu kiedyś sklep GS, ale kilkanaście lat temu go zlikwidowano”, powiedział jeden z panów pod wiatą. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81569) Cztery lata wcześniej inna gazeta podała, że autobus z towarem jeździ po gminie od jedenastu lat, więc mniej więcej od 1991 roku. W Rudnikach bywał dwa razy w tygodniu. „Jeśli zajdzie taka potrzeba, sprowadzimy nawet telewizor”, mówił właściciel. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67390)
 
@@ -326,15 +330,17 @@ Następny raz autobus miał przyjechać dopiero we wtorek. „Rodzina duża, do 
 
 ### Pszczoły
 
-Pasją Zenona Boguckiego na emeryturze były pszczoły. W 2008 roku miał koło Rudnik sporą pasiekę. „Pszczoły są lekarstwem na całe zło”, śmiał się. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82498)
-
-Strona gminy wymienia Rudniki na szlaku kajakowym Górnej Brdy i na trasie rowerowej „Ornitologicznej”. [58](https://przechlewo.pl/strona/kajakowe) [59](https://przechlewo.pl/strona/rowerowe) W 2021 roku mieszkało tu 76 osób. [57](https://www.polskawliczbach.pl/wies_Rudniki_przechlewo_pomorskie)
+Pasją Zenona Boguckiego, dawnego kierownika szkoły, były na emeryturze pszczoły. W 2008 roku miał koło Rudnik sporą pasiekę. „Pszczoły są lekarstwem na całe zło”, śmiał się. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82498)
 
 ### Zebranie w autobusie
 
 W marcu 2008 roku gazeta zapowiedziała zebranie wiejskie w Rudnikach. Miało się odbyć 2 kwietnia o szesnastej, w autobusie szkolnym. Półtorej godziny później na takie samo zebranie, też w autobusie, zaproszono mieszkańców Żołny. [84](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82500)
 
 Sekretarz gminy Przechlewo wyjaśniała, że w tych wsiach nie ma lokalu, w którym można się spotkać. Robiono tak już od kilkunastu lat. „Mieszkańcy nie narzekają, my też nie”, mówiła. [84](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82500) Co mówili sami mieszkańcy, gazeta nie podała. Relacji z zebrania nie znaleźliśmy.
+
+### Dziś
+
+Strona gminy wymienia Rudniki na szlaku kajakowym Górnej Brdy i na trasie rowerowej „Ornitologicznej”. [58](https://przechlewo.pl/strona/kajakowe) [59](https://przechlewo.pl/strona/rowerowe) W 2021 roku mieszkało tu 76 osób. [57](https://www.polskawliczbach.pl/wies_Rudniki_przechlewo_pomorskie)
 
 ### Czego nie wiemy
 
@@ -382,31 +388,25 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **5–6 IX 1887** — Botanik Caspary bada Hartsee. [65](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=103)
 
-**IV 1890** — P. Schnase poleca pigułki na żołądek. [67](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72212886/page/n2)
-
 **2 XII 1890** — Wybory w Pakotulsku. Skarga chce lokalu w szkole w Eisenhammer. [76](https://www.digitale-sammlungen.de/de/view/bsb11502814?page=898)
 
-**III 1891** — Zapowiedź nowej szkoły w Pakotulsku. [21](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_053_245466/page/n1/mode/1up)
+**III 1891** — Zapowiedź nowej szkoły w Pakotulsku. Dzieci stamtąd chodzą dotąd do Eisenhammer. [21](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_053_245466/page/n1/mode/1up)
 
 **X 1895** — Leśniczy strzela do zdziczałej owcy. [24](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_242_257541/page/n1/mode/1up)
 
-**VII 1900** — Robotnik leśny zabija jednego dnia trzynaście żmij, najpewniej koło wsi. [80](https://www.deutsche-digitale-bibliothek.de/newspaper/item/R7KHCYJBLECJHFAVKMBX7UMMFOYCG5AP?issuepage=2)
-
 **3 IV 1905** — Firma huty szkła wykreślona. [87](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VAIREXERWVYZ6Y3LXJ3YZP7QFNFLTMOZ?issuepage=31)
-
-**20 VII 1907** — Fritz Römer wraca przez wieś. [72](https://archive.org/details/jahresbericht00veregoog/page/n141)
 
 **1909** — Kościński opisuje Zielony Most. [3](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
 
-**III 1913** — Berndt z Eisenhammer zdaje egzamin w Toruniu. [75](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_067_168313/page/n1)
+**1914–1919** — Listy strat z wojny. Co najmniej 38 żołnierzy ze wsi, siedmiu nie żyje. [29](https://doi.org/10.5281/zenodo.18330751)
 
 **14 V 1915** — Gazeta pisze o Krzyżu Żelaznym dla syna leśniczego. [77](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_111_168993/page/n2)
 
-**1926** — Na czele gminy stoi Komischke. Kalendarz na rok 1927. [33](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1927/140/)
+**1925** — Spis: we wsi i leśnych osadach mieszka sześcioro Żydów. [39](http://web.archive.org/web/20161021202538/http://gemeinde.eisenhammer.kreis-schlochau.de/)
+
+**1927–1932** — W kalendarzach powiatowych przewodniczącym gminy jest Komischke. [33](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1927/140/) [37](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1932/142/)
 
 **1 V 1927** — W szkole jest 62 dzieci. [32](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112)
-
-**IX 1928** — Sąd wzywa w sprawie starych wpisów dla Mathilde Ziegenhagen. [81](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DEYPS7E2JEV6R4TOWZPWERDUYC2VHC2P?issuepage=4)
 
 **28 II 1945** — Wieś zajmuje 19. armia. [41](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
@@ -419,8 +419,6 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **XI 1954** — Dziennik urzędowy: gromada Rudniki wchodzi do gromady Przechlewo. [46](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754)
 
 **VI 1965** — Gazeta pisze o gospodarstwach bez prądu. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65854)
-
-**IX 1966** — Uczniowie z Rudnik wyróżnieni w konkursie przeciwpożarowym. [91](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66311)
 
 **1974** — Zenon Bogucki zostaje dyrektorem w Przechlewie. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82498)
 
@@ -471,9 +469,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Christian Schulz** — inwalida wojskowy, 1853 rok
 
+**Johann Nitzke** — nauczyciel od 1842 roku
+
 **August Bleske** — nauczyciel w latach 1853–1887, może dłużej
 
 **von Radziewski** — leśniczy, 1894 rok
+
+**Joseph Ziegenhagen** — urodzony tu w 1876 roku, ksiądz i nauczyciel religii
 
 **Glienke i Hentschel** — pomocnik leśny z 1896 roku i leśniczy wyznaczony w 1898 roku
 
