@@ -298,6 +298,12 @@ Pasją Zenona Boguckiego na emeryturze były pszczoły. W 2008 roku miał koł
 
 Strona gminy wymienia Rudniki na szlaku kajakowym Górnej Brdy i na trasie rowerowej „Ornitologicznej”. [56](https://przechlewo.pl/strona/kajakowe) [57](https://przechlewo.pl/strona/rowerowe) W 2021 roku mieszkało tu 76 osób. [55](https://www.polskawliczbach.pl/wies_Rudniki_przechlewo_pomorskie)
 
+### Zebranie w autobusie
+
+W marcu 2008 roku gazeta zapowiedziała zebranie wiejskie w Rudnikach. Miało się odbyć 2 kwietnia o szesnastej, w autobusie szkolnym. Półtorej godziny później na takie samo zebranie, też w autobusie, zaproszono mieszkańców Żołny. [82](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82500)
+
+Sekretarz gminy Przechlewo wyjaśniała, że w tych wsiach nie ma lokalu, w którym można się spotkać. Robiono tak już od kilkunastu lat. „Mieszkańcy nie narzekają, my też nie”, mówiła. [82](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82500) Co mówili sami mieszkańcy, gazeta nie podała. Relacji z zebrania nie znaleźliśmy.
+
 ### Czego nie wiemy
 
 Nie wiemy, kto założył kuźnicę, gdzie dokładnie stała i kiedy zgasła. Nie wiemy, skąd brano rudę, miedź i węgiel. Nie wiemy, skąd nazwa Zielony Most.
@@ -381,6 +387,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **10 II 2006** — Gazeta opisuje sklep w autobusie. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81569)
 
 **14 III 2008** — Bogucki opowiada o kluczach, nartach i pszczołach. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82498)
+
+**28 III 2008** — Gazeta zapowiada zebranie wiejskie w autobusie szkolnym. [82](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82500)
 
 ## Liczby, nazwy, osoby
 
@@ -785,6 +793,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 81. [„Deutscher Reichsanzeiger und Preußischer Staatsanzeiger”, 7 V 1930](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XJIZEIU5B3WSYEFUU4K7IOJLT2265Q7A?issuepage=4) · DE  
    S. 4. Wezwanie sądu: 65 talarów z odsetkami od 29 stycznia 1856 na gospodarstwie Augusta i Emmy Meyerów — Odczyt ze skanu · XII 2026
+
+82. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 28 III 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82500) · PL  
+   S. 3: zapowiedź zebrań wiejskich w Rudnikach i w Żołnie, oba w autobusie szkolnym. Wyjaśnienie sekretarz gminy Przechlewo. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
