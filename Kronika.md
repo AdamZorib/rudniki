@@ -142,7 +142,7 @@ Niecały rok po owcy, we wrześniu 1896 roku, pomocnik leśny Glienke sprzedawa
 
 Pomocnik leśny Glienke z Eisenhammer sprzedaje psa za 20 marek. Gazeta z Grudziądza, wrzesień 1896 roku. [68](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_205_257768/page/n9)
 
-Leśniczy von Radziewski zmarł najpóźniej latem 1898 roku. Od 1 października jego miejsce miał zająć Hentschel. [69](https://archive.org/details/pbc.gda.pl.X_533_2_1898_nr202/page/n8)
+Leśniczy von Radziewski zmarł najpóźniej latem 1898 roku. Od 1 października jego miejsce miał zająć Hentschel. [69](https://archive.org/details/pbc.gda.pl.X_533_2_1898_nr202/page/n8) W lipcu 1907 roku leśniczy Hentschel nadal tu był. Dostał wtedy tytuł „Hegemeister”, którym wyróżniano leśniczych. [83](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OBXNSQ3WSD5FFY3P65FCWWFFB4PSVCXI?issuepage=5)
 
 ### Trzynaście żmij
 
@@ -796,6 +796,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 82. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 28 III 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82500) · PL  
    S. 3: zapowiedź zebrań wiejskich w Rudnikach i w Żołnie, oba w autobusie szkolnym. Wyjaśnienie sekretarz gminy Przechlewo. — Tekst rozpoznany maszynowo · XII 2026
+
+83. [Berliner Neueste Nachrichten, 20 VII 1907](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OBXNSQ3WSD5FFY3P65FCWWFFB4PSVCXI?issuepage=5) · DE  
+   S. 5: tytuł „Hegemeister” dla leśniczych, wśród nich Hentschel z Eisenhammer. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
