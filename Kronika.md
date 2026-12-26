@@ -278,6 +278,10 @@ Po wojsku Bogucki uczył w Szczytnie, a potem znowu w Rudnikach. [56](https:/
 
 W czerwcu 1965 roku gazeta pisała o kółku rolniczym w [Przechlewie](https://adamzorib.github.io/przechlewo/). Sprowadziło trzy maszyny do młócenia z silnikami spalinowymi. Były potrzebne, bo wiele gospodarstw na koloniach, czyli z dala od zwartej zabudowy, nie miało elektryczności. Gazeta wymieniła Lisewo, Łubiankę i Rudniki. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65854)
 
+### Dzieci i pożary
+
+We wrześniu 1966 roku ogłoszono w Koszalinie wyniki konkursu przeciwpożarowego dla szkół z całego województwa. Wśród wyróżnionych byli uczniowie z Rudnik i z [Międzyborza](https://adamzorib.github.io/miedzyborz/). Uczestnicy konkursu wykonali prace społeczne warte ponad 1,2 miliona złotych. Co zrobiły dzieci z Rudnik, gazeta nie napisała. [91](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66311)
+
 ### Motocykl na nartach
 
 Później Bogucki kierował szkołą w Nowej Brdzie. Zimą trudno było tam dojechać. Miał motocykl WSK, czyli wueskę. „Kiedyś wpadłem na pomysł, aby wyposażyć motocykl w narty”, opowiadał. Na skrzyżowaniu tuż przed Rudnikami o mało nie rozjechał go autobus. Narty zdjął. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82498)
@@ -403,6 +407,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **XI 1954** — Dziennik urzędowy: gromada Rudniki wchodzi do gromady Przechlewo. [46](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754)
 
 **VI 1965** — Gazeta pisze o gospodarstwach bez prądu. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65854)
+
+**IX 1966** — Uczniowie z Rudnik wyróżnieni w konkursie przeciwpożarowym. [91](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66311)
 
 **1974** — Zenon Bogucki zostaje dyrektorem w Przechlewie. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82498)
 
@@ -846,6 +852,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 90. [Justiz-Ministerialblatt, 3 I 1862](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NHN37U4LRRS6RBIF7KHUOKGAIC4KWUFD?issuepage=6) · DE  
    S. 6, nr 5: Bölzig z Eisenbrück, Eisenhammer, Voßberg i innymi osadami przechodzi z Białego Boru do Człuchowa. — Odczyt ze skanu · XII 2026
+
+91. [„Głos Koszaliński”, nr 231, 27 IX 1966](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66311) · PL  
+   S. 2. Młodzieżowy konkurs przeciwpożarowy. Wśród wyróżnionych uczniowie z Rudnik i Międzyborza. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
