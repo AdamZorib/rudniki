@@ -94,6 +94,16 @@ Gazeta z Grudziądza zapowiada nową szkołę w Pakotulsku, po niemiecku Pagda
 
 14 marca 1876 roku urodził się tu Joseph Ziegenhagen. Skończył gimnazjum w Chojnicach, potem seminarium w Pelplinie. W 1901 roku został księdzem, a trzy lata później uczył religii w gimnazjum w Lubawie. [26](https://archive.org/details/kpbc.umk.pl.1293_lubawa_einunddreizigster_jahresbericht_1905_001_234557)
 
+### Szkło z królewskiego lasu
+
+W pobliskiej Żołnie, po niemiecku Eisenbrück, była huta szkła. [43](https://polona.pl/preview/f8380144-263e-4c73-aae8-f0f68e28eb9f) [86](https://www.deutsche-digitale-bibliothek.de/newspaper/item/S4QXUOWRIOTYEK3VC77HSWBI2RRLA3MM?issuepage=9) W maju 1870 roku wystawiono ją na sprzedaż. Pracowała. Miała jeden piec do szyb i jeden do butelek i naczyń. Stały przy niej dwa spichlerze, dom właściciela, stodoła, stajnia, kuźnia i szynk. Było też dziesięć domów dla rodzin, najpewniej robotniczych. Sąd wycenił całość na 17 600 talarów. [86](https://www.deutsche-digitale-bibliothek.de/newspaper/item/S4QXUOWRIOTYEK3VC77HSWBI2RRLA3MM?issuepage=9)
+
+![„Die Glashütte ist im Betriebe”](assets/u_hutaryc1870.webp)
+
+Po polsku: huta szkła pracuje. Ogłoszenie o sprzedaży huty w Żołnie, maj 1870 roku. [86](https://www.deutsche-digitale-bibliothek.de/newspaper/item/S4QXUOWRIOTYEK3VC77HSWBI2RRLA3MM?issuepage=9)
+
+Od 1 sierpnia 1874 roku hutę prowadzili kupcy Otto August i Carl Wilhelm Beckerowie. [84](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GPTC2IKZ4GZSSORWBM7B6WDCUYYWSVOL?issuepage=10) Ziemia należała do państwa. W 1884 roku urząd w Kwidzynie szukał dzierżawcy na 24 lata, na ponad 28 hektarów. Pisał, że huta leży 32 kilometry od Człuchowa i około 20 od najbliższej stacji. [87](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WG3SZKCSXRIZMNWT62X6SOTWMYTMKKZ5?issuepage=7) Kto wygrał przetarg, nie wiemy. Firmę Beckerów wykreślono 3 kwietnia 1905 roku. [85](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VAIREXERWVYZ6Y3LXJ3YZP7QFNFLTMOZ?issuepage=31) Kiedy zgasł ostatni piec, też nie wiemy.
+
 ### Godzina
 
 W październiku 1876 roku wybierano elektorów, czyli ludzi, którzy mieli potem wybrać posłów. Głosowano w [Szczytnie](https://adamzorib.github.io/szczytno/#wybory). Z Eisenhammer też było to siedem kilometrów. W skardze napisano, że ludzie przyszli licznie i na czas. [6](https://www.digitale-sammlungen.de/de/view/bsb11365840?page=970)
@@ -334,6 +344,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1853** — Inwalida Christian Schulz prosi sejm o pomoc. [7](https://www.digitale-sammlungen.de/de/view/bsb10517951?page=652)
 
+**24 V 1870** — Termin sprzedaży huty szkła w Żołnie. [86](https://www.deutsche-digitale-bibliothek.de/newspaper/item/S4QXUOWRIOTYEK3VC77HSWBI2RRLA3MM?issuepage=9)
+
 **VII 1874** — Do wsi przyłączono osadę Voßberg. [9](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=287)
 
 **X 1876** — Wybory w Szczytnie i godzina czekania. [6](https://www.digitale-sammlungen.de/de/view/bsb11365840?page=970)
@@ -353,6 +365,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **X 1895** — Leśniczy strzela do zdziczałej owcy. [24](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_242_257541/page/n1/mode/1up)
 
 **VII 1900** — Robotnik leśny zabija jednego dnia trzynaście żmij, najpewniej koło wsi. [78](https://www.deutsche-digitale-bibliothek.de/newspaper/item/R7KHCYJBLECJHFAVKMBX7UMMFOYCG5AP?issuepage=2)
+
+**3 IV 1905** — Firma huty szkła wykreślona. [85](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VAIREXERWVYZ6Y3LXJ3YZP7QFNFLTMOZ?issuepage=31)
 
 **20 VII 1907** — Fritz Römer wraca przez wieś. [70](https://archive.org/details/jahresbericht00veregoog/page/n141)
 
@@ -799,6 +813,18 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 83. [Berliner Neueste Nachrichten, 20 VII 1907](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OBXNSQ3WSD5FFY3P65FCWWFFB4PSVCXI?issuepage=5) · DE  
    S. 5: tytuł „Hegemeister” dla leśniczych, wśród nich Hentschel z Eisenhammer. — Odczyt ze skanu · XII 2026
+
+84. [Deutscher Reichsanzeiger, 23 IX 1874](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GPTC2IKZ4GZSSORWBM7B6WDCUYYWSVOL?issuepage=10) · DE  
+   S. 10: wpis firmy „Glasfabrik Eisenbrueck, Gebrüder Becker” z 19 września. — Odczyt ze skanu · XII 2026
+
+85. [Deutscher Reichsanzeiger, 20 IV 1905](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VAIREXERWVYZ6Y3LXJ3YZP7QFNFLTMOZ?issuepage=31) · DE  
+   S. 31: wykreślenie tej firmy 3 kwietnia. — Odczyt ze skanu · XII 2026
+
+86. [Berlinische Nachrichten, 3 V 1870](https://www.deutsche-digitale-bibliothek.de/newspaper/item/S4QXUOWRIOTYEK3VC77HSWBI2RRLA3MM?issuepage=9) · DE  
+   S. 9: ogłoszenie o sprzedaży huty szkła, piece, budynki i wycena. — Odczyt ze skanu · XII 2026
+
+87. [Deutscher Reichsanzeiger, 12 IV 1884](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WG3SZKCSXRIZMNWT62X6SOTWMYTMKKZ5?issuepage=7) · DE  
+   S. 7: przetarg na dzierżawę huty od 1 października 1884 roku. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
