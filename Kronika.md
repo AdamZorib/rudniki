@@ -122,6 +122,12 @@ Czy pigułki naprawdę pomogły, nie wiemy. Reklamę drukowano długo. Jesienią
 
 Jesienią 1890 roku zmarła tu siedemdziesięcioletnia wdowa Heldt. Gazeta napisała, że kilka dni wcześniej pobiło ją kijami małżeństwo ze wsi. Oboje mieli ponad siedemdziesiąt lat. Wszczęto przeciw nim sprawę karną. [67](https://archive.org/details/dlibra.bibliotekaelblaska.pl.283.10000663/page/n4) O co poszło i jaki był wyrok, nie wiemy.
 
+### Szkoła czy mieszkanie
+
+2 grudnia 1890 roku wybierano posła do parlamentu w Berlinie. W okręgu numer 33 głosowano w [Pakotulsku](https://adamzorib.github.io/pakotulsko/), w mieszkaniu przewodniczącego komisji. Ksiądz Welnitz z [Przechlewa](https://adamzorib.github.io/przechlewo/) i inni napisali skargę. Ich kandydat przegrał. Według nich lokal powinien być w szkole w Eisenhammer. [74](https://www.digitale-sammlungen.de/de/view/bsb11502814?page=898)
+
+Komisja parlamentu też się dziwiła, że lokal był na samym skraju okręgu. Uznała za mało prawdopodobne, że zabrakło sali albo że drogi były za złe. Zaproponowała jednak uznać wybór za ważny. O okręgach chciała tylko zawiadomić rząd pruski. [74](https://www.digitale-sammlungen.de/de/view/bsb11502814?page=898) Co było dalej, nie wiemy.
+
 ### Owca, która wolała las
 
 Rzeźnikowi z Eisenhammer uciekła do lasu owca. Zdziczała i zaczęła unikać ludzi. Często widywano ją „w towarzystwie dzikiej zwierzyny”. W październiku 1895 roku gazeta napisała, że zastrzelił ją leśniczy „v. R.”. [24](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_242_257541/page/n1/mode/1up) Leśniczym był tu wtedy von Radziewski, więc to pewnie on. [23](https://www.digitale-sammlungen.de/de/view/bsb11660780?page=92)
@@ -147,6 +153,16 @@ Römer zapisał też, że na południe od leśniczówki Forstbrück budowano wł
 ### Chłopak z Eisenhammer zdaje egzamin
 
 W marcu 1913 roku Berndt z Eisenhammer skończył w Toruniu katolicką szkołę, która przygotowywała do seminarium nauczycielskiego. Nauczycielem jeszcze nie był. Zdał egzamin, po którym można było iść do seminarium. Zdali wszyscy, dwudziestu trzech uczniów. [73](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_067_168313/page/n1) Imienia gazeta nie podała. Czy Berndt potem uczył i gdzie, nie wiemy.
+
+### Syn leśniczego
+
+14 maja 1915 roku toruńska gazeta wydrukowała nazwiska żołnierzy, którzy dostali Krzyż Żelazny drugiej klasy. Był wśród nich saper Herbert Saekel, jednoroczny ochotnik. Jego ojciec Eugen był królewskim leśniczym w Eisenhammer. Syn chodził kiedyś do gimnazjum w Bydgoszczy, a z zawodu był redaktorem. [75](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_111_168993/page/n2)
+
+![„Pionier Herbert Saekel”](assets/u_saekel1915.webp)
+
+Kawałek listy odznaczonych. Eisenhammer bei Prechlau to Rudniki koło Przechlewa. [75](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_111_168993/page/n2)
+
+To najpewniej ten sam Herbert Saekel, który potem pisał książki. Urodził się w 1891 roku w Johannisthal, zmarł w 1943. [76](https://d-nb.info/gnd/116743190) W latach 1919–1920 był redaktorem pisma „Neues Rheinland” w Mönchengladbach. [77](https://de.wikipedia.org/wiki/Hans_Rudolf_Hartung) W 1921 roku wydał wiersze. W 1940 roku, w hitlerowskich Niemczech i w czasie następnej wojny, wydał dwa zeszyty o walce, po 32 strony. Jeden był o ataku z miotaczami ognia z marca 1918 roku, drugi o granatach ręcznych. [76](https://d-nb.info/gnd/116743190) Co jeszcze robił w czasach nazizmu, nie wiemy. Gazeta z 1915 roku nie podała, kiedy się urodził, więc pewności nie ma.
 
 ### Te same nazwiska
 
@@ -308,6 +324,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **IV 1890** — P. Schnase poleca pigułki na żołądek. [65](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72212886/page/n2)
 
+**2 XII 1890** — Wybory w Pakotulsku. Skarga chce lokalu w szkole w Eisenhammer. [74](https://www.digitale-sammlungen.de/de/view/bsb11502814?page=898)
+
 **III 1891** — Zapowiedź nowej szkoły w Pakotulsku. [21](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_053_245466/page/n1/mode/1up)
 
 **X 1895** — Leśniczy strzela do zdziczałej owcy. [24](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_242_257541/page/n1/mode/1up)
@@ -317,6 +335,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1909** — Kościński opisuje Zielony Most. [3](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
 
 **III 1913** — Berndt z Eisenhammer zdaje egzamin w Toruniu. [73](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_067_168313/page/n1)
+
+**14 V 1915** — Gazeta pisze o Krzyżu Żelaznym dla syna leśniczego. [75](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_111_168993/page/n2)
 
 **1926** — Na czele gminy stoi Komischke. Kalendarz na rok 1927. [33](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1927/140/)
 
@@ -721,6 +741,18 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 73. [„Die Presse”, Toruń, nr 67, 1913](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_067_168313/page/n1) · DE  
    Egzamin w katolickiej szkole przygotowującej przyszłych nauczycieli w Toruniu — Odczyt ze skanu · XII 2026
+
+74. [Reichstag, 8. kadencja, I sesja 1890/91, druki nr 374 i 481: sprawozdania o wyborze posła von Helldorffa, Berlin, 14 III i 6 V 1891](https://www.digitale-sammlungen.de/de/view/bsb11502814?page=898) · DE  
+   Obrazy 898 i 900: okręg wyborczy nr 33. Według skargi trzeba było głosować nie w Pagdanzig, lecz w szkole w Eisenhammer. — Odczyt ze skanu · XII 2026
+
+75. [„Die Presse”, Toruń, nr 111, 14 V 1915](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_111_168993/page/n2) · DE  
+   Odznaczeni Krzyżem Żelaznym drugiej klasy, wśród nich Herbert Saekel, syn Eugena Saekela z Eisenhammer — Odczyt ze skanu · XII 2026
+
+76. [Herbert Saekel, kartoteka osób i katalog Niemieckiej Biblioteki Narodowej](https://d-nb.info/gnd/116743190) · DE  
+   Dziennikarz i pisarz, ur. 1891 w Johannisthal, zm. 1943. Druki z lat 1919 i 1921 oraz dwa zeszyty z 1940 roku: „Feuer – marsch! Flammensturm bei Unternehmen Michael (21.3.1918)” i „Wenn es Mann gegen Mann geht” — Sprawdzono ze źródłem · XII 2026
+
+77. [Hans Rudolf Hartung, niemiecka Wikipedia](https://de.wikipedia.org/wiki/Hans_Rudolf_Hartung) · DE  
+   Przypis o piśmie „Neues Rheinland” z lat 1919–1920 z Mönchengladbach i o jego redaktorze Herbercie Saekelu (1891–1943) — Opracowanie wtórne · odczyt XII 2026
 
 ## O opracowaniu
 
