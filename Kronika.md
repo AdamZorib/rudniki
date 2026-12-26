@@ -80,7 +80,7 @@ W 1853 roku Christian Schulz z Eisenhammer napisał do sejmu w Berlinie. By�
 
 W 1853 roku stałym nauczycielem został tu August Bleske. [16](https://www.digitale-sammlungen.de/de/view/bsb10014925?page=134) Na początku 1887 roku nadal uczył. Miał 63 lata, jedną klasę i 131 uczniów. Drugiego nauczyciela nie było. [20](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n124/mode/1up)
 
-Wiosną 1887 roku urząd szukał do Eisenhammer nowego nauczyciela. Miał być katolikiem. [66](https://www.digitale-sammlungen.de/de/view/bsb11575913?page=235) Bleske pewnie odchodził. Uczył tu trzydzieści cztery lata. [16](https://www.digitale-sammlungen.de/de/view/bsb10014925?page=134)
+Wiosną 1887 roku urząd szukał do Eisenhammer nowego nauczyciela. Miał być katolikiem. [66](https://www.digitale-sammlungen.de/de/view/bsb11575913?page=235) Bleske pewnie odchodził. Uczył tu trzydzieści cztery lata. [16](https://www.digitale-sammlungen.de/de/view/bsb10014925?page=134) W marcu 1896 i w marcu 1902 roku gazety znów podawały, że posada w Eisenhammer jest wolna. Za każdym razem była to posada dla katolika. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_068_257572) [94](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528784)
 
 W 1871 roku spis zapytał o czytanie i pisanie. Umiało to 128 mieszkańców powyżej dziesięciu lat. Nie umiało 91. [17](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498)
 
@@ -117,6 +117,16 @@ Głosowanie się nie zaczęło. Według skargi czekano godzinę, żeby skrzykną
 ![„Eisenhammer (7 Kilometer)”](assets/skarga-1878.webp)
 
 Skarga na wybory w Szczytnie, po niemiecku Ziethen. Początek przesunięto „um eine Stunde”, o godzinę. [6](https://www.digitale-sammlungen.de/de/view/bsb11365840?page=970)
+
+### Kowal z listy
+
+Johann August Schnase urodził się w Eisenhammer 16 sierpnia 1855 roku. Był kowalem. Ostatni znany adres miał w Berlinie. Należał do landwery, czyli do starszych rezerwistów, a tym nie wolno było wyjechać z kraju bez pozwolenia. W styczniu 1884 roku sąd wezwał go przez gazetę, bo zarzucano mu właśnie to. Na liście było 104 mężczyzn. Mieli przyjść 7 czerwca o dziesiątej rano do sądu na berlińskim Moabicie, pokój numer 10. [92](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SHJAU2OC5C7LXHGFTPPBHRJDVII3UXSQ?issuepage=5) Czy ktoś przyszedł, nie wiemy.
+
+![Numer 70](assets/schnase1884k.webp)
+
+W środku kowal Schnase, urodzony 16 sierpnia 1855 roku w Eisenhammer. Z listy sądu w Berlinie. [92](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SHJAU2OC5C7LXHGFTPPBHRJDVII3UXSQ?issuepage=5)
+
+Podobne nazwisko jest w spisie z 1748 roku. Mieszkał tu wtedy Martyn Sznaz. [2](https://polona.pl/preview/2a4d8dfa-6443-4eb0-b336-eebccde3c317) Czy to ta sama rodzina, nie wiemy.
 
 ### Jezioro prawie nie do zdobycia
 
@@ -365,6 +375,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **X 1876** — Wybory w Szczytnie i godzina czekania. [6](https://www.digitale-sammlungen.de/de/view/bsb11365840?page=970)
 
 **1879** — Najstarszy znany nam zapis nazwy Zielony Most. [5](https://polona.pl/preview/f417abaa-b712-4931-8517-c0825c127c3c)
+
+**I 1884** — Sąd w Berlinie szuka kowala Schnasego z Eisenhammer. [92](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SHJAU2OC5C7LXHGFTPPBHRJDVII3UXSQ?issuepage=5)
 
 **1887** — Jeden nauczyciel i 131 uczniów. [20](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n124/mode/1up)
 
@@ -855,6 +867,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 91. [„Głos Koszaliński”, nr 231, 27 IX 1966](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66311) · PL  
    S. 2. Młodzieżowy konkurs przeciwpożarowy. Wśród wyróżnionych uczniowie z Rudnik i Międzyborza. — Tekst rozpoznany maszynowo · XII 2026
+
+92. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 4 I 1884](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SHJAU2OC5C7LXHGFTPPBHRJDVII3UXSQ?issuepage=5) · DE  
+   S. 5, sąd w Berlinie wzywa 104 dawnych żołnierzy. Numer 70: kowal Schnase, urodzony „in Eisenhammer, Schlochau, Kreis Marienwerder”. — Odczyt ze skanu · XII 2026
+
+93. [„Der Gesellige”, Grudziądz, nr 68, 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_068_257572) · DE  
+   Wolne posady nauczycieli: Eisenhammer, zgłoszenia do inspektora szkolnego w Przechlewie, posada katolicka. — Tekst rozpoznany maszynowo · XII 2026
+
+94. [„Thorner Zeitung”, 1 III 1902](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528784) · DE  
+   Wolne posady nauczycieli: „Stelle zu Eisenhammer, Kreis Schlochau, kathol.” — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
