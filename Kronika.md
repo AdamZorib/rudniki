@@ -78,7 +78,7 @@ W 1853 roku Christian Schulz z Eisenhammer napisał do sejmu w Berlinie. By�
 
 ### Sto trzydzieści jeden dzieci
 
-W tym samym roku stałym nauczycielem został tu August Bleske. [16](https://www.digitale-sammlungen.de/de/view/bsb10014925?page=134) Na początku 1887 roku nadal uczył. Miał 63 lata, jedną klasę i 131 uczniów. Drugiego nauczyciela nie było. [20](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n124/mode/1up)
+W 1853 roku stałym nauczycielem został tu August Bleske. [16](https://www.digitale-sammlungen.de/de/view/bsb10014925?page=134) Na początku 1887 roku nadal uczył. Miał 63 lata, jedną klasę i 131 uczniów. Drugiego nauczyciela nie było. [20](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n124/mode/1up)
 
 Wiosną 1887 roku urząd szukał do Eisenhammer nowego nauczyciela. Miał być katolikiem. [64](https://www.digitale-sammlungen.de/de/view/bsb11575913?page=235) Bleske pewnie odchodził. Uczył tu trzydzieści cztery lata. [16](https://www.digitale-sammlungen.de/de/view/bsb10014925?page=134)
 
@@ -143,6 +143,10 @@ Leśniczy von Radziewski zmarł najpóźniej latem 1898 roku. Od 1 październik
 W lipcu 1907 roku Fritz Römer, nauczyciel z Połczyna, wędrował po powiecie i spisywał rośliny. Prawie cały czas padało. 20 lipca, ostatniego dnia, wracał przez Eisenhammer. W lesie sosnowym na północ od wsi rosły korzeniówki, smukłe i złotożółte. [70](https://archive.org/details/jahresbericht00veregoog/page/n141)
 
 Römer zapisał też, że na południe od leśniczówki Forstbrück budowano właśnie szosę przez Brdę. [70](https://archive.org/details/jahresbericht00veregoog/page/n141)
+
+### Chłopak z Eisenhammer zdaje egzamin
+
+W marcu 1913 roku Berndt z Eisenhammer skończył w Toruniu katolicką szkołę, która przygotowywała do seminarium nauczycielskiego. Nauczycielem jeszcze nie był. Zdał egzamin, po którym można było iść do seminarium. Zdali wszyscy, dwudziestu trzech uczniów. [73](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_067_168313/page/n1) Imienia gazeta nie podała. Czy Berndt potem uczył i gdzie, nie wiemy.
 
 ### Te same nazwiska
 
@@ -242,6 +246,10 @@ Na początku 1985 roku partia miała w Przechlewie gminną konferencję. Refer
 
 W 1970 roku policzono pola. Było ich 108 hektarów. Dobrej ziemi nie było wcale. Większość miała klasę piątą, resztę zapisano jako czwartą gorszą i szóstą. [47](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100) W 1985 roku wieś stanęła w konkursie gospodarności. Przydzielono ją do grupy wsi „rozrzuconych, o słabych glebach”. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3373)
 
+### Czternaście punktów
+
+We wrześniu 2003 roku wsie z gminy ścigały się w turnieju. Wygrały razem [Pawłówko](https://adamzorib.github.io/pawlowko/) i Dąbrowa. Miały po 109 punktów. Rudniki zdobyły czternaście i były ostatnie. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74584) Dwa lata później drużyny nie wystawiły. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81958) Trudno się dziwić. W całej wsi mieszkało wtedy około 65 osób. [55](https://www.polskawliczbach.pl/wies_Rudniki_przechlewo_pomorskie)
+
 ### Siedem zwykłych, dwa kwadratowe
 
 Był piątek, zima 2006 roku. Koło przystanku stało kilka osób. Czekały na autobus, ale nie po to, żeby nim jechać. W środku był sklep. Na półkach leżały chleb, margaryna, papierosy, gazety, a nawet zabawki. Z przodu jechała łopata do śniegu. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81569)
@@ -251,10 +259,6 @@ Prowadził go Antoni Frieda razem z synem. Zaczynał ze wspólnikiem od małego
 Następny raz autobus miał przyjechać dopiero we wtorek. „Rodzina duża, do tego psy, kury, trzeba kupić dużo”, tłumaczyła jedna z klientek. Ktoś wziął siedem chlebów zwykłych i dwa kwadratowe. Po ponad pół godzinie autobus pojechał dalej, do Suszki. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81569)
 
 „Kokosów na tym biznesie się nie zarabia”, mówił Frieda. Nie chciał jednak przestać. Brakowałoby mu tych wyjazdów i rozmów. „Niektórzy z moich klientów mają tak ciekawe historie, że można by książkę napisać”. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81569)
-
-### Czternaście punktów
-
-We wrześniu 2003 roku wsie z gminy ścigały się w turnieju. Wygrały razem [Pawłówko](https://adamzorib.github.io/pawlowko/) i Dąbrowa. Miały po 109 punktów. Rudniki zdobyły czternaście i były ostatnie. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74584) Dwa lata później drużyny nie wystawiły. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81958) Trudno się dziwić. W całej wsi mieszkało wtedy około 65 osób. [55](https://www.polskawliczbach.pl/wies_Rudniki_przechlewo_pomorskie)
 
 ### Pszczoły
 
@@ -311,6 +315,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **20 VII 1907** — Fritz Römer wraca przez wieś. [70](https://archive.org/details/jahresbericht00veregoog/page/n141)
 
 **1909** — Kościński opisuje Zielony Most. [3](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
+
+**III 1913** — Berndt z Eisenhammer zdaje egzamin w Toruniu. [73](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_067_168313/page/n1)
 
 **1926** — Na czele gminy stoi Komischke. Kalendarz na rok 1927. [33](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1927/140/)
 
@@ -712,6 +718,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 72. [„Der Gesellige”, Grudziądz, nr 120, 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_120_246892/page/n4) · DE  
    Wiadomość z powiatu człuchowskiego z 25 maja: droga dzieci leśniczego do szkoły — Odczyt ze skanu · XII 2026
+
+73. [„Die Presse”, Toruń, nr 67, 1913](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_067_168313/page/n1) · DE  
+   Egzamin w katolickiej szkole przygotowującej przyszłych nauczycieli w Toruniu — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
