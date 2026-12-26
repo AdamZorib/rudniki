@@ -8,7 +8,7 @@ Najpierw była kuźnica za Przechlewem. Od niej wieś miała niemiecką nazwę E
 
 ### Pracowity czeladnik
 
-17 kwietnia 1659 roku spisano w [Człuchowie](https://adamzorib.github.io/czluchow/) umowę. Starostwo oddawało w dzierżawę kuźnicę, „która leży za Przechlewem”. Wziął ją Greger Wärner. W umowie nazwano go „pracowitym czeladnikiem”. Dostał ją na trzy lata. Miał płacić piętnaście talarów rocznie, w dwóch ratach. [1](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+17 kwietnia 1659 roku spisano w Człuchowie umowę. Starostwo oddawało w dzierżawę kuźnicę, „która leży za Przechlewem”. Wziął ją Greger Wärner. W umowie nazwano go „pracowitym czeladnikiem”. Dostał ją na trzy lata. Miał płacić piętnaście talarów rocznie, w dwóch ratach. [1](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
 Wyliczono wszystko, co mu przekazano. Cztery małe cęgi i jedne duże. Duży młot na dwie ręce i mały do jednej. Koło, które porusza miechy, i drugie koło, do wielkiego młota. Kowadło na klocu. Dwie dysze „do rozdmuchiwania ognia”. Było też jedno koło nieużywane, może zepsute. [1](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
@@ -144,6 +144,14 @@ Pomocnik leśny Glienke z Eisenhammer sprzedaje psa za 20 marek. Gazeta z Gru
 
 Leśniczy von Radziewski zmarł najpóźniej latem 1898 roku. Od 1 października jego miejsce miał zająć Hentschel. [69](https://archive.org/details/pbc.gda.pl.X_533_2_1898_nr202/page/n8)
 
+### Trzynaście żmij
+
+Latem 1900 roku w lasach powiatu było bardzo dużo żmij. Robotnik leśny zabił jednego dnia trzynaście. Trafił na nie na jednej ścieżce w młodniku „Eisenhammer”, najpewniej koło Rudnik. Napisała o tym gazeta aż w Nadrenii. [78](https://www.deutsche-digitale-bibliothek.de/newspaper/item/R7KHCYJBLECJHFAVKMBX7UMMFOYCG5AP?issuepage=2)
+
+![„13 dieser gefährlichen Reptilien”](assets/u_zmije1900.webp)
+
+Po polsku: trzynaście tych groźnych gadów. Wiadomość o żmijach w młodniku „Eisenhammer”. Gazeta z Haan w Nadrenii, 24 lipca 1900. [78](https://www.deutsche-digitale-bibliothek.de/newspaper/item/R7KHCYJBLECJHFAVKMBX7UMMFOYCG5AP?issuepage=2)
+
 ### Złote rośliny
 
 W lipcu 1907 roku Fritz Römer, nauczyciel z Połczyna, wędrował po powiecie i spisywał rośliny. Prawie cały czas padało. 20 lipca, ostatniego dnia, wracał przez Eisenhammer. W lesie sosnowym na północ od wsi rosły korzeniówki, smukłe i złotożółte. [70](https://archive.org/details/jahresbericht00veregoog/page/n141)
@@ -193,6 +201,14 @@ Spis szkół: dwie klasy, 29 chłopców i 33 dziewczęta. Jedynka w szesnastej
 Dwa lata wcześniej spis policzył we wsi i w leśnych osadach sześcioro Żydów. [39](http://web.archive.org/web/20161021202538/http://gemeinde.eisenhammer.kreis-schlochau.de/) Kilkoro mieszkało tu już dawniej. Cztery spisy z lat 1871–1905 podają od trzech do sześciu osób. [17](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) [18](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) [25](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) [27](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) W 1925 roku była to pewnie jedna rodzina, a chłopiec był jej synem. Jak się nazywali i co się z nimi stało, nie wiemy.
 
 W 1931 roku szkołą kierował Leo Kroschel. [36](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1931/167/)
+
+### Łóżko, skrzynia i 133 talary
+
+Josef i Agnes Spors mieli w Rudnikach gospodarstwo. W księdze gruntowej, czyli urzędowym spisie ziemi i długów, stały przy nim stare wpisy. Mathilde Ziegenhagen miała dostać 133 talary po matce, łóżko albo 15 talarów i skrzynię wartą 4 talary. Do tego 517 talarów po ojcu, utrzymanie i wyprawę wartą 74 talary. [79](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DEYPS7E2JEV6R4TOWZPWERDUYC2VHC2P?issuepage=4)
+
+Talarów od dawna nie było. W 1928 roku Sporsowie poprosili sąd w [Człuchowie](https://adamzorib.github.io/czluchow/), żeby stare wpisy straciły ważność. [79](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DEYPS7E2JEV6R4TOWZPWERDUYC2VHC2P?issuepage=4) W lutym 1929 roku sąd się zgodził. [80](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BSWWLESPHJSQSUZL7S6C3XKSZF4EWJGI?issuepage=11) Kiedy je zapisano i czy Mathilde dostała swoje łóżko, nie wiemy.
+
+Podobny dług miał przy swojej ziemi robotnik leśny August Meyer z żoną Emmą. Było to 65 talarów, reszta zapłaty dla dawnego właściciela, Josepha Michalke. Odsetki liczono od 29 stycznia 1856 roku. W 1930 roku sąd szukał ludzi, którym te pieniądze się należały. [81](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XJIZEIU5B3WSYEFUU4K7IOJLT2265Q7A?issuepage=4)
 
 ### Wieś na mapie
 
@@ -330,6 +346,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **X 1895** — Leśniczy strzela do zdziczałej owcy. [24](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_242_257541/page/n1/mode/1up)
 
+**VII 1900** — Robotnik leśny zabija jednego dnia trzynaście żmij, najpewniej koło wsi. [78](https://www.deutsche-digitale-bibliothek.de/newspaper/item/R7KHCYJBLECJHFAVKMBX7UMMFOYCG5AP?issuepage=2)
+
 **20 VII 1907** — Fritz Römer wraca przez wieś. [70](https://archive.org/details/jahresbericht00veregoog/page/n141)
 
 **1909** — Kościński opisuje Zielony Most. [3](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
@@ -341,6 +359,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1926** — Na czele gminy stoi Komischke. Kalendarz na rok 1927. [33](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1927/140/)
 
 **1 V 1927** — W szkole jest 62 dzieci. [32](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112)
+
+**IX 1928** — Sąd wzywa w sprawie starych wpisów dla Mathilde Ziegenhagen. [79](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DEYPS7E2JEV6R4TOWZPWERDUYC2VHC2P?issuepage=4)
 
 **28 II 1945** — Wieś zajmuje 19. armia. [41](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
@@ -753,6 +773,18 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 77. [Hans Rudolf Hartung, niemiecka Wikipedia](https://de.wikipedia.org/wiki/Hans_Rudolf_Hartung) · DE  
    Przypis o piśmie „Neues Rheinland” z lat 1919–1920 z Mönchengladbach i o jego redaktorze Herbercie Saekelu (1891–1943) — Opracowanie wtórne · odczyt XII 2026
+
+78. [„Haaner Volks-Zeitung”, 24 VII 1900](https://www.deutsche-digitale-bibliothek.de/newspaper/item/R7KHCYJBLECJHFAVKMBX7UMMFOYCG5AP?issuepage=2) · DE  
+   S. 2. Wiadomość z powiatu człuchowskiego: trzynaście żmij na ścieżce w młodniku Eisenhammer — Odczyt ze skanu · XII 2026
+
+79. [„Deutscher Reichsanzeiger und Preußischer Staatsanzeiger”, 21 IX 1928](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DEYPS7E2JEV6R4TOWZPWERDUYC2VHC2P?issuepage=4) · DE  
+   S. 4. Wezwanie sądu w Człuchowie z 4 września 1928: stare wpisy dla Mathilde Ziegenhagen na gospodarstwie Sporsów — Odczyt ze skanu · XII 2026
+
+80. [„Deutscher Reichsanzeiger und Preußischer Staatsanzeiger”, 8 II 1929](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BSWWLESPHJSQSUZL7S6C3XKSZF4EWJGI?issuepage=11) · DE  
+   S. 11. Wyrok z 2 lutego 1929 w sprawie tych samych wpisów — Tekst rozpoznany maszynowo · XII 2026
+
+81. [„Deutscher Reichsanzeiger und Preußischer Staatsanzeiger”, 7 V 1930](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XJIZEIU5B3WSYEFUU4K7IOJLT2265Q7A?issuepage=4) · DE  
+   S. 4. Wezwanie sądu: 65 talarów z odsetkami od 29 stycznia 1856 na gospodarstwie Augusta i Emmy Meyerów — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
