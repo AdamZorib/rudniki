@@ -893,4 +893,4 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 ## O opracowaniu
 
-**O opracowaniu** · Wydanie pierwsze, 25 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty niemieckie omówiono po polsku. Większość gazet po 1945 roku czytaliśmy z tekstu rozpoznanego maszynowo, dlatego w cytatach mogą być drobne błędy. O kuźnicy znamy tylko jeden dokument.
+**O opracowaniu** · Wydanie pierwsze, 25 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty niemieckie omówiono po polsku. Większość gazet po 1945 roku czytaliśmy z tekstu rozpoznanego maszynowo, dlatego w cytatach mogą być drobne błędy. O kuźnicy znamy tylko jeden dokument.**Jak zacytować** · A. Birosz, Kronika Rudnik, w: Ziemia Czarne, https://adamzorib.github.io/rudniki/ (dostęp: data). Każdy rozdział ma własny adres. Otwórz rozdział ze spisu treści i skopiuj adres z paska przeglądarki. Jeśli cytujesz fakt, sprawdź go najpierw w źródle, do którego prowadzi numer.
