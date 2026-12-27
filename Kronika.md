@@ -144,6 +144,10 @@ Jesienią 1890 roku zmarła tu siedemdziesięcioletnia wdowa Heldt. Gazeta napi
 
 Komisja parlamentu też się dziwiła, że lokal był na samym skraju okręgu. Uznała za mało prawdopodobne, że zabrakło sali albo że drogi były za złe. Zaproponowała jednak uznać wybór za ważny. O okręgach chciała tylko zawiadomić rząd pruski. [76](https://www.digitale-sammlungen.de/de/view/bsb11502814?page=898) Co było dalej, nie wiemy.
 
+### Na buraki do Saksonii
+
+Wiosną część ludzi wyjeżdżała na kilka miesięcy do Saksonii i okolic, do pracy przy burakach cukrowych. Po polsku mówiono, że jadą „na saksy”. Według książki z 1890 roku z Rudnik jeździło 28 osób na 323 mieszkańców, czyli mniej więcej co dwunasta. [95](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275) Jak wyglądała podróż i praca, opisuje [Kronika Krzemieniewa](https://adamzorib.github.io/krzemieniewo/#saksy).
+
 ### Daleka droga do szkoły
 
 Część dzieci przychodziła do szkoły w Eisenhammer z [Pakotulska](https://adamzorib.github.io/pakotulsko/#szkola). Najdłuższa droga miała siedem kilometrów. W marcu 1891 roku gazeta zapowiedziała, że Pakotulsko dostanie własną szkołę. [21](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_053_245466/page/n1/mode/1up)
@@ -878,6 +882,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 94. [„Thorner Zeitung”, 1 III 1902](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528784) · DE  
    Wolne posady nauczycieli: „Stelle zu Eisenhammer, Kreis Schlochau, kathol.” — Tekst rozpoznany maszynowo · XII 2026
+
+95. [K. Kaerger, Die Sachsengängerei, 1890](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275) · DE  
+   S. 263, tabela XVI, powiat człuchowski: Eisenhammer, 323 mieszkańców, 28 wyjeżdżających, 8,6 procent. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
