@@ -302,7 +302,7 @@ We wrześniu 1966 roku ogłoszono w Koszalinie wyniki konkursu przeciwpożarow
 
 ### Motocykl na nartach
 
-Później Bogucki kierował szkołą w Nowej Brdzie. Zimą trudno było tam dojechać. Miał motocykl WSK, czyli wueskę. „Kiedyś wpadłem na pomysł, aby wyposażyć motocykl w narty”, opowiadał. Na skrzyżowaniu tuż przed Rudnikami o mało nie rozjechał go autobus. Narty zdjął. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82498)
+Później Bogucki kierował szkołą w Nowej Brdzie. Zimą trudno było tam dojechać. Miał motocykl WSK, czyli wueskę. „Kiedyś wpadłem na pomysł, aby wyposażyć motocykl w narty”, opowiadał. Na skrzyżowaniu tuż przed Rudnikami o mało nie rozjechał go autobus. Narty zdjął. Potem uczył razem z żoną w [Sokolu](https://adamzorib.github.io/sokole/#sko). [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82498)
 
 W 1974 roku został dyrektorem szkoły w [Przechlewie](https://adamzorib.github.io/przechlewo/). Zrobiło się w niej ciasno, bo zamknięto szkoły w pięciu wsiach. Jedną z nich były Rudniki. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82498)
 
