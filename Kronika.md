@@ -18,6 +18,8 @@ Umowa na kuźnicę za Przechlewem. W spisie: „4 kleine Zangen, 1 große Zange
 
 Koła obracała najpewniej woda ze strugi, nad którą leży wieś. Umowa o tym nie mówi, bo dla obu stron było to pewnie oczywiste.
 
+Ta umowa to najstarszy zapis, który sami widzieliśmy. Mścisław Wikaryjczak, który ułożył kalendarium okolic Przechlewa, podaje jednak, że królewską wieś Rudniki wymieniono już w 1624 roku. Gdzie, nie napisał. [96](https://szkolaprzechlewo.szkolnastrona.pl/download/pl/2021/09/z-dziejow-ziemi-przechlewskiej---kalendarium-okolicy----(do-konca-1945-r.).pdf)
+
 ### Żelazny młot, miedziana robota
 
 Nazwa mówi o żelazie, a umowa mówi o miedzi. Gdy Wärner robił dla zamku coś nowego, mógł wziąć najwyżej 18 groszy za funt. Gdy dostał z zamku starą miedź do przerobienia, tylko cztery grosze. [1](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) Czy kuto tu także żelazo, nie wiemy.
@@ -60,7 +62,7 @@ W XIX wieku wieś urosła do ponad trzystu osób. Miała jedną klasę i jedne
 
 ### Książka z Królewca
 
-W 1823 roku wydrukowano w Królewcu starą kronikę o Krzyżakach i ich wojnach. Na początku książki jest lista tych, którzy ją zamówili. Stoi na niej „Die Dorfschule zu Eisenhammer”, najpewniej szkoła wiejska w dzisiejszych Rudnikach. [73](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=35) To najstarszy ślad tutejszej szkoły, jaki mamy.
+W 1823 roku wydrukowano w Królewcu starą kronikę o Krzyżakach i ich wojnach. Na początku książki jest lista tych, którzy ją zamówili. Stoi na niej „Die Dorfschule zu Eisenhammer”, najpewniej szkoła wiejska w dzisiejszych Rudnikach. [73](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=35) To najstarszy druk, w którym ją znaleźliśmy. Według kalendarium okolic Przechlewa szkołę założono w 1817 roku, a uczył w niej Piotr Michalke. Skąd to wiadomo, autor nie podał. [96](https://szkolaprzechlewo.szkolnastrona.pl/download/pl/2021/09/z-dziejow-ziemi-przechlewskiej---kalendarium-okolicy----(do-konca-1945-r.).pdf)
 
 Wiejskich szkół jest na tej liście pięćdziesiąt dziewięć. [73](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=35) [Czterdzieści trzy](https://adamzorib.github.io/czarne/szkoly.html#kronika1823) to najpewniej wsie z naszego portalu. Kto zdecydował o zakupie i kto zapłacił, nie wiemy.
 
@@ -98,7 +100,7 @@ Od 1 sierpnia 1874 roku hutę prowadzili kupcy Otto August i Carl Wilhelm Beck
 
 ### Ksiądz z Eisenhammer
 
-14 marca 1876 roku urodził się tu Joseph Ziegenhagen. Skończył gimnazjum w Chojnicach, potem seminarium w Pelplinie. W 1901 roku został księdzem, a trzy lata później uczył religii w gimnazjum w Lubawie. [26](https://archive.org/details/kpbc.umk.pl.1293_lubawa_einunddreizigster_jahresbericht_1905_001_234557)
+14 marca 1876 roku urodził się tu Joseph Ziegenhagen. Skończył gimnazjum w Chojnicach, potem seminarium w Pelplinie. W 1901 roku został księdzem, a trzy lata później uczył religii w gimnazjum w Lubawie. [26](https://archive.org/details/kpbc.umk.pl.1293_lubawa_einunddreizigster_jahresbericht_1905_001_234557) Od 1912 do 1920 roku był proboszczem w pobliskim [Przechlewie](https://adamzorib.github.io/przechlewo/). [96](https://szkolaprzechlewo.szkolnastrona.pl/download/pl/2021/09/z-dziejow-ziemi-przechlewskiej---kalendarium-okolicy----(do-konca-1945-r.).pdf)
 
 ### Godzina czekania na głosowanie
 
@@ -885,6 +887,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 95. [K. Kaerger, Die Sachsengängerei, 1890](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275) · DE  
    S. 263, tabela XVI, powiat człuchowski: Eisenhammer, 323 mieszkańców, 28 wyjeżdżających, 8,6 procent. — Odczyt ze skanu · XII 2026
+
+96. [Mścisław Wikaryjczak, Z dziejów Ziemi Przechlewskiej, kalendarium okolicy (do końca 1945 r.)](https://szkolaprzechlewo.szkolnastrona.pl/download/pl/2021/09/z-dziejow-ziemi-przechlewskiej---kalendarium-okolicy----(do-konca-1945-r.).pdf) · PL  
+   Wpisy pod latami 1624, 1817 i 1876. Przy tych wpisach nie ma źródeł. Przypisy odsyłają do innych prac autora. — Opracowanie wtórne · odczyt XII 2026
 
 ## O opracowaniu
 
