@@ -448,7 +448,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 |---|---|---|
 | 1818 | 105 | 12 dymów, liczba z opracowania. [40](https://poewangelicku.pl/przewodnik/dziedzictwo/rudniki-cmentarz.html) |
 | 1867 | 313 | Spis pruski. [17](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
-| 1871 | 325 | 253 katolików, 69 ewangelików i 3 Żydów. [17](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
+| 1871 | 325 | 34 domy. 253 katolików, 69 ewangelików i 3 Żydów. [17](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
 | 1885 | 323 | 242 katolików, 75 ewangelików i 6 Żydów. 36 domów. [18](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) |
 | 1895 | 312 | 206 katolików, 100 ewangelików i 6 Żydów. [25](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) |
 | 1905 | 329 | 237 katolików, 88 ewangelików i 4 Żydów. [27](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) |
