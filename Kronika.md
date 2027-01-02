@@ -74,13 +74,23 @@ W marcu 1830 roku w Eisenhammer leżało 36 chorych. To była piąta część
 
 Na jednej z działek osiadł porucznik Wedelstädt ze znanej szlacheckiej rodziny. W 1831 roku jego małe dzieci miały już opiekuna, dziedzica o tym samym nazwisku. Syna Franciszka Kościński nazwał robotnikiem. Obok zapisał rok 1846. W 1909 roku potomkowie porucznika nadal tu mieszkali. „Lubo zubożeli, jeszcze się tam utrzymują”, zanotował. [3](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
 
+### Prawo do krzyża
+
+Podoficer Math. Kanthack służył w 16. pułku piechoty. 7 listopada 1817 roku zwolniono go do Eisenhammer. [97](https://www.digitale-sammlungen.de/de/view/bsb10014910?page=161) Za wojnę z Napoleonem nie dostał Żelaznego Krzyża, tylko prawo, żeby go odziedziczyć po kimś innym.
+
+31 grudnia 1837 roku król wydał rozkaz w tej sprawie. Pułk ogłosił potem listę żołnierzy, których chciał przedstawić do odznaczenia. Jest na niej Kanthack. Jego zaświadczenie o prawie do krzyża miało numer 100. [97](https://www.digitale-sammlungen.de/de/view/bsb10014910?page=161) Czy nadal tu mieszkał i czy dostał krzyż, nie wiemy.
+
+### Kawałek lasu na sprzedaż
+
+W 1841 roku państwo sprzedawało kawałek lasu. Miał niecałe jedenaście mórg, czyli prawie trzy hektary. Z trzech stron otaczały go pola Eisenhammer, a z czwartej las majątku Pakotulsko. Licytację wyznaczono na 28 września po południu, na miejscu. Cena zaczynała się od dwudziestu talarów i dwudziestu srebrnych groszy. [98](https://www.digitale-sammlungen.de/de/view/bsb10014913?page=566) Kto kupił, nie wiemy.
+
 ### Prośba inwalidy
 
 W 1853 roku Christian Schulz z Eisenhammer napisał do sejmu w Berlinie. Był inwalidą wojskowym i miał 65 lat. Żona była sparaliżowana. Miał też na utrzymaniu troje dzieci. Prosił o stałą pensję albo chociaż o jednorazową pomoc. Komisja zaproponowała, żeby sejm przeszedł do następnej sprawy. [7](https://www.digitale-sammlungen.de/de/view/bsb10517951?page=652)
 
 ### Sto trzydzieści jeden dzieci
 
-W marcu 1842 roku nauczycielem został tu Johann Nitzke. [15](https://www.digitale-sammlungen.de/de/view/bsb10014914?page=378) W 1853 roku stałą posadę dostał August Bleske. [16](https://www.digitale-sammlungen.de/de/view/bsb10014925?page=134) W 1871 roku spis zapytał o czytanie i pisanie. Umiało to 128 mieszkańców powyżej dziesięciu lat. Nie umiało 91. [17](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) Na początku 1887 roku Bleske nadal uczył. Miał 63 lata, jedną klasę i 131 uczniów. Drugiego nauczyciela nie było. [20](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n124/mode/1up)
+W marcu 1842 roku nauczycielem został tu Johann Nitzke. [15](https://www.digitale-sammlungen.de/de/view/bsb10014914?page=378) 3 stycznia 1847 roku przyjęto Josepha Rimmera, katolika, na trzy lata. [99](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=427) W 1853 roku stałą posadę dostał August Bleske. [16](https://www.digitale-sammlungen.de/de/view/bsb10014925?page=134) W 1871 roku spis zapytał o czytanie i pisanie. Umiało to 128 mieszkańców powyżej dziesięciu lat. Nie umiało 91. [17](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) Na początku 1887 roku Bleske nadal uczył. Miał 63 lata, jedną klasę i 131 uczniów. Drugiego nauczyciela nie było. [20](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n124/mode/1up)
 
 Wiosną 1887 roku urząd szukał do Eisenhammer nowego nauczyciela. Miał być katolikiem. [66](https://www.digitale-sammlungen.de/de/view/bsb11575913?page=235) Bleske pewnie odchodził. Uczył tu trzydzieści cztery lata. [16](https://www.digitale-sammlungen.de/de/view/bsb10014925?page=134) W marcu 1896 i w marcu 1902 roku gazety znów podawały, że posada w Eisenhammer jest wolna. Za każdym razem była to posada dla katolika. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_068_257572) [94](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528784)
 
@@ -97,6 +107,12 @@ W pobliskiej Żołnie, po niemiecku Eisenbrück, była huta szkła. [43](https:
 Po polsku: huta szkła pracuje. Ogłoszenie o sprzedaży huty w Żołnie, maj 1870 roku. [88](https://www.deutsche-digitale-bibliothek.de/newspaper/item/S4QXUOWRIOTYEK3VC77HSWBI2RRLA3MM?issuepage=9)
 
 Od 1 sierpnia 1874 roku hutę prowadzili kupcy Otto August i Carl Wilhelm Beckerowie. [86](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GPTC2IKZ4GZSSORWBM7B6WDCUYYWSVOL?issuepage=10) Ziemia należała do państwa. W 1884 roku urząd w Kwidzynie szukał dzierżawcy na 24 lata, na ponad 28 hektarów. Pisał, że huta leży 32 kilometry od Człuchowa i około 20 od najbliższej stacji. [89](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WG3SZKCSXRIZMNWT62X6SOTWMYTMKKZ5?issuepage=7) Kto wygrał przetarg, nie wiemy. Firmę Beckerów wykreślono 3 kwietnia 1905 roku. [87](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VAIREXERWVYZ6Y3LXJ3YZP7QFNFLTMOZ?issuepage=31) Kiedy zgasł ostatni piec, też nie wiemy.
+
+### Kto pilnuje szkoły
+
+Nauczyciel miał nad sobą miejscowego inspektora. W 1875 roku urząd w Kwidzynie odebrał to zadanie proboszczowi Rehbronnowi z Przechlewa. Szkoły w Przechlewie i w Eisenhammer miał odtąd nadzorować tamtejszy właściciel majątku, von Gostowski. [100](https://www.digitale-sammlungen.de/de/view/bsb11313993?page=260)
+
+Od 1 lipca 1882 roku szkoły wróciły pod opiekę księdza. Był nim proboszcz z Przechlewa. Gazeta nazwała go „Wellnik”, [101](https://www.digitale-sammlungen.de/de/view/bsb11459106?page=17) ale w spisie szkół z 1887 roku jest Wellnitz. [20](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n124/mode/1up) To ten sam ksiądz, który potem z innymi napisał skargę na wybory. Na początku 1888 roku jego też zwolniono. Nadzór dostał państwowy inspektor Henkel. [102](https://www.digitale-sammlungen.de/de/view/bsb11575914?page=65) Dlaczego urząd zmieniał zdanie, ogłoszenia nie mówią.
 
 ### Ksiądz z Eisenhammer
 
@@ -121,6 +137,10 @@ Johann August Schnase urodził się w Eisenhammer 16 sierpnia 1855 roku. Był 
 W środku kowal Schnase, urodzony 16 sierpnia 1855 roku w Eisenhammer. Z listy sądu w Berlinie. [92](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SHJAU2OC5C7LXHGFTPPBHRJDVII3UXSQ?issuepage=5)
 
 O nazwiskach Sznaz i Schnase piszemy przy listach strat.
+
+### Stolarz Bleske
+
+Eduard August Bleske urodził się w Eisenhammer 18 lutego 1859 roku. Takie samo nazwisko nosił nauczyciel, który uczył tu wtedy od sześciu lat. Czy to jego syn, nie wiemy. Eduard został czeladnikiem stolarskim i był w rezerwie. Wiosną 1885 roku sąd w Człuchowie wezwał go przez dziennik urzędowy. Zarzucano mu, że wyjechał z kraju i nie zawiadomił o tym wojska. Rozprawę wyznaczono na 24 czerwca o dziesiątej. [103](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=538) Dokąd wyjechał i jaki był wyrok, nie wiemy.
 
 ### Jezioro prawie nie do zdobycia
 
@@ -191,6 +211,14 @@ Po polsku: trzynaście tych groźnych gadów. Wiadomość o żmijach w młodni
 W lipcu 1907 roku Fritz Römer, nauczyciel z Połczyna, wędrował po powiecie i spisywał rośliny. Prawie cały czas padało. 20 lipca, ostatniego dnia, wracał przez Eisenhammer. W lesie sosnowym na północ od wsi rosły korzeniówki, smukłe i złotożółte. [72](https://archive.org/details/jahresbericht00veregoog/page/n141)
 
 Römer zapisał też, że na południe od leśniczówki Forstbrück budowano właśnie szosę przez Brdę. [72](https://archive.org/details/jahresbericht00veregoog/page/n141)
+
+### Leśniczy Saekel i jego koledzy
+
+W 1912 roku leśniczym w Eisenhammer był już Saekel. 1 września leśnicy z okolic Przechlewa wybrali go na przewodniczącego swojego koła. Przyszło czternastu. Uchwalili też prośbę do władz, żeby leśnicy bez stałej posady nie musieli mieszkać pod jednym dachem z robotnikami. [104](https://archive.org/details/deutsche-forst-zeitung-27)
+
+Następne zebranie Saekel zwołał na 27 października, do hotelu Hillmeistera w Przechlewie. Prosił, żeby przyszły też panie. W programie był wykład o ubezpieczeniu na życie. Przyszło „niestety tylko” jedenastu członków, a wykładu nie było, bo zabrakło mówcy. [104](https://archive.org/details/deutsche-forst-zeitung-27)
+
+Po wojnie Saekel nadal działał w związku. 18 grudnia 1919 roku założono w Pile nowy oddział związku leśników. Saekel został jego sekretarzem. 15 maja 1920 roku na zebraniu koła z Czarnego mówił o planowanej reformie pensji. Przyszło 24 z 29 członków. Według sprawozdania wykład był zajmujący. [105](https://archive.org/details/deutsche-forst-zeitung-34) O jego synu opowiadamy niżej.
 
 ### Chłopak z Eisenhammer zdaje egzamin
 
@@ -302,6 +330,12 @@ W czerwcu 1965 roku gazeta pisała o kółku rolniczym w [Przechlewie](https:
 
 We wrześniu 1966 roku ogłoszono w Koszalinie wyniki konkursu przeciwpożarowego dla szkół z całego województwa. Wśród wyróżnionych byli uczniowie z Rudnik i z [Międzyborza](https://adamzorib.github.io/miedzyborz/). Uczestnicy konkursu wykonali prace społeczne warte ponad 1,2 miliona złotych. Co zrobiły dzieci z Rudnik, gazeta nie napisała. [91](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66311)
 
+### Trzy kombajny na tysiąc hektarów
+
+W połowie lipca 1973 roku spółdzielnia kółek rolniczych z Przechlewa szykowała się do żniw. Miała trzy kombajny, ponad dwadzieścia snopowiązałek i około trzydziestu traktorów. Rolnicy zamówili pomoc na mniej więcej tysiąc hektarów. [106](https://bibliotekacyfrowa.eu/dlibra/publication/edition/73027)
+
+Zacząć miano w Garbku, bo na piaskach zboże dojrzewa wcześniej. Potem maszyny miały jechać do Rudnik, Przechlewka, [Pawłówka](https://adamzorib.github.io/pawlowko/) i Lisewa. [106](https://bibliotekacyfrowa.eu/dlibra/publication/edition/73027) Ile pól skosiły w Rudnikach, gazeta nie podała.
+
 ### Motocykl na nartach
 
 Później Bogucki kierował szkołą w Nowej Brdzie. Zimą trudno było tam dojechać. Miał motocykl WSK, czyli wueskę. „Kiedyś wpadłem na pomysł, aby wyposażyć motocykl w narty”, opowiadał. Na skrzyżowaniu tuż przed Rudnikami o mało nie rozjechał go autobus. Narty zdjął. Potem uczył razem z żoną w [Sokolu](https://adamzorib.github.io/sokole/#sko). [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82498)
@@ -320,15 +354,19 @@ W 1970 roku policzono pola. Było ich 108 hektarów. Dobrej ziemi nie było wc
 
 Na początku 1985 roku partia miała w Przechlewie gminną konferencję. Referat chwalił partyjne zebrania, ale nie wszyscy się z nim zgodzili. Andrzej Barański miał kłopot z jedną wsią: „Mamy jednak i Rudniki, gdzie nie mogą się pozbierać członkowie partii, i my nie możemy się z nimi pozbierać”. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3320)
 
+### Stawy z pstrągami
+
+W październiku 2000 roku gazeta opisała hodowlę pstrągów w Starej Brdzie Pilskiej. Dodała, że w powiecie jest jeszcze kilka takich stawów, między innymi w Rudnikach i w Sporyszu. [107](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59934)
+
 ### Ostatnie miejsce w turnieju
 
-We wrześniu 2003 roku wsie z gminy ścigały się w turnieju. Wygrały razem [Pawłówko](https://adamzorib.github.io/pawlowko/) i Dąbrowa. Miały po 109 punktów. Rudniki zdobyły czternaście i były ostatnie. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74584) Dwa lata później drużyny nie wystawiły. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81958) W całej wsi mieszkało wtedy około 65 osób. [57](https://www.polskawliczbach.pl/wies_Rudniki_przechlewo_pomorskie)
+We wrześniu 2003 roku wsie z gminy ścigały się w turnieju. Wygrały razem Pawłówko i Dąbrowa. Miały po 109 punktów. Rudniki zdobyły czternaście i były ostatnie. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74584) Dwa lata później drużyny nie wystawiły. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81958) W całej wsi mieszkało wtedy około 65 osób. [57](https://www.polskawliczbach.pl/wies_Rudniki_przechlewo_pomorskie)
 
 ### Sklep w autobusie
 
 W piątek, zimą 2006 roku, przyjechał do Rudnik dziennikarz Piotr Furtak. Koło przystanku stało kilka osób. Czekały na autobus, ale nie po to, żeby nim jechać. W środku był sklep. Na półkach leżały chleb, margaryna, papierosy, gazety, a nawet zabawki. Z przodu jechała łopata do śniegu. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81569)
 
-Prowadził go Antoni Frieda razem z synem. Zaczynał ze wspólnikiem od małego mercedesa. Potem mieli robura, ale zimą się nie sprawdzał. Wtedy kupili autobus. „Był tu kiedyś sklep GS, ale kilkanaście lat temu go zlikwidowano”, powiedział jeden z panów pod wiatą. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81569) Cztery lata wcześniej inna gazeta podała, że autobus z towarem jeździ po gminie od jedenastu lat, więc mniej więcej od 1991 roku. W Rudnikach bywał dwa razy w tygodniu. „Jeśli zajdzie taka potrzeba, sprowadzimy nawet telewizor”, mówił właściciel. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67390)
+Prowadził go Antoni Frieda razem z synem. Zaczynał ze wspólnikiem od małego mercedesa. Potem mieli robura, ale zimą się nie sprawdzał. Wtedy kupili autobus. „Był tu kiedyś sklep GS, ale kilkanaście lat temu go zlikwidowano”, powiedział jeden z panów pod wiatą. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81569) Cztery lata wcześniej ta sama gazeta podała, że autobus z towarem jeździ po gminie od jedenastu lat, więc mniej więcej od 1991 roku. W Rudnikach bywał dwa razy w tygodniu. „Jeśli zajdzie taka potrzeba, sprowadzimy nawet telewizor”, mówił właściciel. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67390)
 
 Następny raz autobus miał przyjechać dopiero we wtorek. „Rodzina duża, do tego psy, kury, trzeba kupić dużo”, tłumaczyła jedna z klientek. Ktoś wziął siedem chlebów zwykłych i dwa kwadratowe. Po ponad pół godzinie autobus pojechał dalej, do Suszki. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81569)
 
@@ -372,7 +410,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **III–IV 1830** — Gorączka: 48 chorych, siedem osób umiera. [13](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=104)
 
+**28 IX 1841** — Termin sprzedaży kawałka lasu między polami wsi. [98](https://www.digitale-sammlungen.de/de/view/bsb10014913?page=566)
+
 **30 III 1842** — Nauczycielem zostaje Johann Nitzke. [15](https://www.digitale-sammlungen.de/de/view/bsb10014914?page=378)
+
+**3 I 1847** — Nauczycielem zostaje na trzy lata Joseph Rimmer. [99](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=427)
 
 **17 II 1853** — Stałym nauczycielem zostaje August Bleske. [16](https://www.digitale-sammlungen.de/de/view/bsb10014925?page=134)
 
@@ -384,11 +426,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VII 1874** — Do wsi przyłączono osadę Voßberg. [9](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=287)
 
+**1875** — Proboszcz z Przechlewa traci nadzór nad szkołą. [100](https://www.digitale-sammlungen.de/de/view/bsb11313993?page=260)
+
 **X 1876** — Wybory w Szczytnie i godzina czekania. [6](https://www.digitale-sammlungen.de/de/view/bsb11365840?page=970)
 
 **1879** — Najstarszy znany nam zapis nazwy Zielony Most. [5](https://polona.pl/preview/f417abaa-b712-4931-8517-c0825c127c3c)
 
 **I 1884** — Sąd w Berlinie szuka kowala Schnasego z Eisenhammer. [92](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SHJAU2OC5C7LXHGFTPPBHRJDVII3UXSQ?issuepage=5)
+
+**24 VI 1885** — Termin rozprawy przeciw stolarzowi Bleskemu. [103](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=538)
 
 **1887** — Jeden nauczyciel i 131 uczniów. [20](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n124/mode/1up)
 
@@ -403,6 +449,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **3 IV 1905** — Firma huty szkła wykreślona. [87](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VAIREXERWVYZ6Y3LXJ3YZP7QFNFLTMOZ?issuepage=31)
 
 **1909** — Kościński opisuje Zielony Most. [3](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
+
+**1 IX 1912** — Leśniczy Saekel zostaje przewodniczącym koła leśników. [104](https://archive.org/details/deutsche-forst-zeitung-27)
 
 **1914–1919** — Listy strat z wojny. Co najmniej 38 żołnierzy ze wsi, siedmiu nie żyje. [29](https://doi.org/10.5281/zenodo.18330751)
 
@@ -425,6 +473,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **XI 1954** — Dziennik urzędowy: gromada Rudniki wchodzi do gromady Przechlewo. [46](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754)
 
 **VI 1965** — Gazeta pisze o gospodarstwach bez prądu. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65854)
+
+**VII 1973** — Spółdzielnia z Przechlewa planuje żniwa w Rudnikach. [106](https://bibliotekacyfrowa.eu/dlibra/publication/edition/73027)
 
 **1974** — Zenon Bogucki zostaje dyrektorem w Przechlewie. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82498)
 
@@ -890,6 +940,39 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 96. [Mścisław Wikaryjczak, Z dziejów Ziemi Przechlewskiej, kalendarium okolicy (do końca 1945 r.)](https://szkolaprzechlewo.szkolnastrona.pl/download/pl/2021/09/z-dziejow-ziemi-przechlewskiej---kalendarium-okolicy----(do-konca-1945-r.).pdf) · PL  
    Wpisy pod latami 1624, 1817 i 1876. Przy tych wpisach nie ma źródeł. Przypisy odsyłają do innych prac autora. — Opracowanie wtórne · odczyt XII 2026
+
+97. [Amtsblatt der Regierung zu Marienwerder (Kwidzyn), 1838, s. 71](https://www.digitale-sammlungen.de/de/view/bsb10014910?page=161) · DE  
+   Wykaz zwolnionych żołnierzy 16. pułku piechoty, którzy mieli prawo odziedziczyć Żelazny Krzyż: zaświadczenie nr 100, podoficer Math. Kanthack, Eisenhammer, powiat Schlochau. — Odczyt ze skanu · I 2027
+
+98. [Amtsblatt der Regierung zu Marienwerder (Kwidzyn), 1841, ogłoszenia, s. 276](https://www.digitale-sammlungen.de/de/view/bsb10014913?page=566) · DE  
+   Sprzedaż działki leśnej między polami wsi Eisenhammer, 28 września 1841 roku. — Odczyt ze skanu · I 2027
+
+99. [Amtsblatt der Regierung zu Marienwerder (Kwidzyn), 1847, s. 139](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=427) · DE  
+   Wykaz nauczycieli, nr 3: Joseph Rimmer, Eisenhammer w obwodzie Baldenburg, od 3 stycznia 1847 roku na trzy lata, katolik. — Odczyt ze skanu · I 2027
+
+100. [Amtsblatt der Regierung zu Marienwerder (Kwidzyn), 1875](https://www.digitale-sammlungen.de/de/view/bsb11313993?page=260) · DE  
+   Kronika osobowa, nr 25: nadzór nad szkołami w Przechlewie i Eisenhammer przechodzi z proboszcza Rehbronna na v. Gostowskiego. — Tekst rozpoznany maszynowo · I 2027
+
+101. [„Germania” (Berlin), początek VII 1882](https://www.digitale-sammlungen.de/de/view/bsb11459106?page=17) · DE  
+   Wiadomość z Człuchowa z 30 czerwca: od 1 lipca nadzór nad szkołami w Przechlewie, Damerau i Eisenhammer ma proboszcz Wellnik z Przechlewa. — Tekst rozpoznany maszynowo · I 2027
+
+102. [Amtsblatt der Regierung zu Marienwerder (Kwidzyn), 1888, s. 21](https://www.digitale-sammlungen.de/de/view/bsb11575914?page=65) · DE  
+   Kronika osobowa: nadzór nad szkołami w Damerau, Eisenhammer i Przechlewie dostaje inspektor Henkel, a proboszcz Welnik jest zwolniony. — Tekst rozpoznany maszynowo · I 2027
+
+103. [Oeffentlicher Anzeiger, dodatek do dziennika urzędowego w Kwidzynie, 1885, s. 370](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=538) · DE  
+   Nr 63: wezwanie dla czeladnika stolarskiego Eduarda Augusta Bleskego, urodzonego 18 lutego 1859 roku w Eisenhammer. — Odczyt ze skanu · I 2027
+
+104. [Deutsche Forst-Zeitung, t. 27, 1912](https://archive.org/details/deutsche-forst-zeitung-27) · DE  
+   S. 845: zebranie leśniczych z 1 września 1912 roku i wybór Saekla. Nr 42: zaproszenie na 27 października. Dalej sprawozdanie z tego zebrania. — Tekst rozpoznany maszynowo · I 2027
+
+105. [Deutsche Forst-Zeitung, t. 35, 1920 (w archive.org plik „34.1919”)](https://archive.org/details/deutsche-forst-zeitung-34) · DE  
+   Nr 3, s. 45–46: zebranie w Pile 18 grudnia 1919 roku, Saekel sekretarzem. Nr 25: zebranie koła z Czarnego 15 maja 1920 roku. — Tekst rozpoznany maszynowo · I 2027
+
+106. [„Głos Koszaliński”, nr 187 (6684), 16 VII 1973](https://bibliotekacyfrowa.eu/dlibra/publication/edition/73027) · PL  
+   S. 3: „Małe żniwa rozpoczęte”, plany spółdzielni z Przechlewa. — Tekst rozpoznany maszynowo · I 2027
+
+107. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 13 X 2000](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59934) · PL  
+   S. 4: o hodowli pstrągów w Starej Brdzie Pilskiej. Wzmianka o stawach w Rudnikach i Sporyszu. — Tekst rozpoznany maszynowo · I 2027
 
 ## O opracowaniu
 
